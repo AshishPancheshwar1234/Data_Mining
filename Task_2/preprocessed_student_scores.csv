@@ -1,0 +1,1001 @@
+id,first_name,last_name,gender,drop_out,grade,age,class,math_score,history_score,physics_score,chemistry_score,biology_score,english_score,geography_score
+1,Paul,Casey,male,False,3.0,27.0,Lawyer,73.0,81.0,93.0,97.0,63.0,80.0,87.0
+2,Danielle,Sandoval,female,False,2.0,47.0,Doctor,90.0,86.0,96.0,100.0,90.0,88.0,90.0
+3,Tina,Andrews,female,False,9.0,13.0,Government Officer,81.0,97.0,95.0,96.0,65.0,77.0,94.0
+4,Tara,Clark,female,False,5.0,3.0,Artist,71.0,74.0,88.0,80.0,89.0,63.0,86.0
+5,Anthony,Campos,male,False,5.0,10.0,Data Science,84.0,77.0,65.0,65.0,80.5,74.0,76.0
+6,Kelly,Wade,female,False,2.0,26.0,Data Science,93.0,100.0,67.0,78.0,72.0,80.0,84.0
+7,Anthony,Smith,male,False,3.0,23.0,Software Engineer,99.0,96.0,97.0,73.0,88.0,76.0,64.0
+8,George,Short,male,False,2.0,34.0,Software Engineer,95.0,95.0,95.5,63.0,84.0,70.0,85.0
+9,Stanley,Gutierrez,male,False,6.0,25.0,Data Science,94.0,68.0,94.0,85.0,81.0,74.0,72.0
+10,Audrey,Simpson,female,False,3.0,16.0,Teacher,98.0,69.0,88.0,71.0,67.0,71.0,73.0
+11,Gabrielle,White,female,False,2.0,7.0,Teacher,65.0,60.0,97.0,94.0,71.0,81.0,66.0
+12,Clinton,Randolph,male,False,1.0,7.0,Data Science,80.0,61.0,100.0,80.5,87.0,64.0,61.0
+13,Patricia,Gomez,female,True,7.0,4.0,Business Owner,94.0,59.0,69.0,67.0,89.0,65.0,73.0
+14,Pamela,Jackson,female,False,10.0,2.0,Software Engineer,66.0,94.0,86.0,100.0,57.0,90.0,80.0
+15,Laura,Jackson,female,False,3.0,39.0,Doctor,96.0,90.0,86.0,82.0,92.0,82.0,87.0
+16,Roger,Wiley,male,False,6.0,0.0,Business Owner,94.0,50.0,78.0,64.0,79.0,74.0,84.0
+17,Vicki,Thompson,female,False,3.0,30.0,Scientist,92.0,64.0,93.0,91.0,80.0,89.0,72.0
+18,Maxwell,Davidson,male,False,2.0,28.0,Software Engineer,86.0,83.0,85.0,79.0,93.0,76.0,77.0
+19,Jonathan,Werner,male,False,1.0,37.0,Doctor,92.0,87.0,92.0,99.0,97.0,87.0,86.0
+20,Angela,Rios,female,False,2.0,27.0,Software Engineer,99.0,65.0,98.0,75.0,66.0,72.0,100.0
+21,Tim,Nichols,male,True,3.0,15.5,Software Engineer,100.0,90.0,72.0,98.0,73.0,97.0,72.0
+22,Kyle,Willis,male,False,8.0,4.0,Business Owner,94.5,55.0,78.0,94.0,83.0,88.0,88.0
+23,Shannon,Simpson,female,False,9.0,2.0,Business Owner,89.0,72.0,68.0,72.0,71.0,54.0,90.0
+24,Sean,Griffin,male,False,9.0,1.0,Business Owner,51.5,76.0,81.0,80.0,56.0,80.0,79.0
+25,Cassandra,West,female,False,4.0,35.0,Software Engineer,87.0,91.0,90.0,88.0,95.0,88.0,93.0
+26,Patricia,Chavez,female,False,5.0,22.0,Doctor,92.0,86.0,87.0,81.0,93.0,90.0,99.0
+27,Jason,Williams,male,False,3.0,34.0,Banker,100.0,77.0,80.0,94.0,63.0,90.0,90.0
+28,Peter,Gibbs,male,False,0.0,23.0,Writer,64.0,75.0,93.0,79.0,81.0,96.0,85.0
+29,Jeffrey,Blanchard,male,False,1.0,17.0,Accountant,79.0,65.0,99.0,88.0,76.0,77.0,83.0
+30,Carol,Hill,female,False,3.0,19.0,Accountant,82.0,100.0,61.0,97.0,36.0,74.0,73.0
+31,Angie,Miller,female,False,0.0,14.0,Software Engineer,88.0,69.0,87.0,100.0,88.0,85.0,72.0
+32,Cynthia,Knapp,female,False,4.0,30.0,Designer,70.0,68.0,92.0,74.0,82.0,85.0,72.0
+33,Timothy,Bryant,male,False,4.0,30.0,Accountant,77.0,96.0,98.0,89.0,85.0,62.0,62.0
+34,Phyllis,Diaz,female,False,1.0,24.0,Banker,99.0,84.0,84.0,78.0,78.0,77.0,68.0
+35,Lisa,Burns,female,False,3.0,31.0,Data Science,90.0,93.0,91.0,80.0,86.0,69.0,62.0
+36,Kelly,Farley,female,False,1.0,21.0,Data Science,65.0,70.0,78.0,98.0,80.0,66.0,65.0
+37,Ryan,Lee,male,False,2.0,25.0,Construction Engineer,99.0,94.0,87.0,71.0,89.0,91.0,96.0
+38,Michael,Gilmore,male,False,1.0,29.0,Construction Engineer,92.0,100.0,85.0,89.0,81.0,91.0,88.0
+39,Miguel,Martinez,male,False,4.0,21.0,Banker,77.0,64.0,64.0,88.0,94.0,82.0,78.0
+40,Christopher,Taylor,male,False,4.0,18.0,Accountant,92.0,60.0,66.0,87.0,60.0,83.0,79.5
+41,Emily,Holloway,female,False,4.0,31.0,Software Engineer,85.0,97.0,64.0,90.0,74.0,69.5,81.0
+42,Jesus,Rasmussen,male,True,7.0,4.0,Business Owner,65.0,55.0,66.0,50.0,88.0,56.0,86.0
+43,Lauren,Farmer,female,True,6.0,3.0,Software Engineer,93.0,94.0,92.0,73.0,87.0,98.0,63.0
+44,Pamela,Cole,female,False,4.0,3.0,Game Developer,97.0,99.0,85.0,96.0,91.0,68.0,73.0
+45,David,Gillespie,male,True,4.0,3.0,Business Owner,54.0,99.0,79.0,57.0,53.0,95.0,83.0
+46,Kenneth,Davis,male,True,5.0,5.0,Business Owner,88.0,53.0,50.0,58.0,84.0,53.0,96.0
+47,Elizabeth,Martin,female,False,5.0,27.0,Lawyer,71.0,85.0,93.0,68.0,100.0,91.0,87.0
+48,Billy,Soto,male,False,0.0,28.0,Stock Investor,81.0,98.0,89.5,70.0,97.0,65.0,65.0
+49,Kimberly,Kelly,female,False,4.0,32.0,Data Science,80.0,78.0,86.0,80.0,64.0,68.0,100.0
+50,Sonia,Noble,female,False,0.0,14.0,Accountant,100.0,89.0,90.0,93.0,36.0,83.0,74.0
+51,Christopher,Stewart,male,False,6.0,16.0,Stock Investor,76.0,72.0,96.0,65.0,89.0,87.0,94.0
+52,Sandra,Thornton,female,False,2.0,24.0,Lawyer,99.0,81.0,73.0,70.0,85.0,86.0,61.0
+53,Luke,Shannon,male,False,9.0,0.0,Business Owner,64.0,70.0,61.0,81.0,87.0,51.0,70.0
+54,Lindsay,Pruitt,female,False,3.0,32.0,Banker,90.0,96.0,86.0,61.0,89.0,98.0,68.0
+55,Jamie,Taylor,male,False,2.0,3.0,Game Developer,85.0,100.0,92.0,68.0,60.0,84.5,83.0
+56,Jennifer,Murphy,female,False,6.0,31.0,Software Engineer,90.0,60.0,84.0,88.0,76.0,71.0,99.0
+57,Melissa,Lee,female,False,3.0,21.0,Data Science,95.0,72.0,79.0,86.0,87.0,81.0,62.0
+58,David,Vaughn,male,True,2.0,18.0,Banker,94.0,78.0,73.0,97.0,67.0,78.0,69.5
+59,Jacob,Hanson,male,False,7.0,26.0,Software Engineer,94.0,89.0,64.0,96.0,91.0,95.0,77.0
+60,Casey,May,male,False,4.0,23.0,Software Engineer,89.0,85.0,90.0,79.0,85.0,96.0,98.0
+61,Michelle,Roman,female,False,2.0,1.0,Game Developer,91.0,81.0,88.0,71.0,78.0,83.0,76.0
+62,Brittany,Koch,female,False,5.0,33.0,Lawyer,83.0,86.0,61.0,99.0,99.0,88.0,73.0
+63,Brian,Lewis,male,False,7.0,2.0,Business Owner,98.0,65.0,53.0,64.0,52.0,96.0,62.0
+64,Veronica,Cameron,female,False,1.0,34.0,Banker,83.0,97.0,65.0,88.0,67.0,95.0,69.0
+65,Eric,Reyes,male,False,2.0,18.0,Construction Engineer,86.5,73.0,99.0,70.0,63.0,80.0,78.0
+66,Kristy,Weber,female,True,6.0,2.0,Business Owner,90.0,54.0,77.0,74.0,76.0,96.0,88.0
+67,Anthony,Smith,male,False,3.0,27.0,Software Engineer,92.0,86.0,66.0,69.0,100.0,96.5,80.0
+68,Steven,Stephens,male,False,2.0,8.0,Real Estate Developer,64.0,64.0,73.0,76.0,90.5,97.0,91.0
+69,Henry,Davis,male,False,4.0,14.0,Software Engineer,90.0,70.0,85.0,60.0,81.0,71.0,88.0
+70,Raymond,Shea,male,False,10.0,22.0,Banker,99.0,81.0,96.0,69.0,91.0,87.0,83.0
+71,Jill,Perez,female,False,1.0,15.0,Designer,89.0,66.0,93.0,81.0,86.0,92.0,70.0
+72,Kimberly,Bonilla,female,True,3.0,22.0,Writer,62.0,87.0,93.0,83.0,93.0,97.0,73.0
+73,Louis,Edwards,male,True,10.0,1.0,Business Owner,61.0,70.0,69.0,64.0,59.0,78.0,80.0
+74,Michael,Hodge,male,True,8.0,3.0,Business Owner,51.5,54.0,66.0,87.0,99.0,58.0,68.0
+75,Anna,Li,female,False,2.0,20.0,Software Engineer,85.0,100.0,64.0,68.0,73.0,81.0,87.0
+76,Andrea,Case,female,False,7.0,27.0,Software Engineer,99.0,90.0,96.0,92.0,100.0,98.0,77.0
+77,Jennifer,Garcia,female,False,4.0,24.0,Software Engineer,87.0,63.0,60.0,90.0,89.0,95.5,71.0
+78,Rhonda,Davenport,female,False,1.0,5.0,Data Science,75.0,91.0,80.0,93.0,74.0,93.0,65.0
+79,Chelsea,Craig,female,False,7.0,34.0,Data Science,88.0,94.0,80.0,63.0,68.0,77.0,64.0
+80,Shawn,Chase,male,False,3.0,16.0,Software Engineer,87.0,79.0,89.0,68.0,93.0,75.0,92.0
+81,Elizabeth,Calhoun,female,True,3.0,3.0,Software Engineer,87.0,67.0,94.0,92.0,62.0,58.0,65.0
+82,Lisa,Harris,female,False,1.0,15.0,Stock Investor,76.0,67.0,83.0,85.0,91.0,61.0,67.0
+83,Carol,Snyder,male,False,7.0,11.0,Government Officer,60.0,80.0,61.0,63.0,95.0,92.0,69.5
+84,Charles,Butler,male,False,7.0,32.0,Software Engineer,85.0,65.0,99.0,100.0,88.0,93.0,72.0
+85,James,Dawson,male,False,4.0,28.0,Data Science,73.0,67.0,70.0,71.0,65.0,73.0,87.0
+86,Dennis,Kim,male,False,1.0,24.0,Software Engineer,85.0,71.0,74.33333333333333,80.0,70.0,77.0,66.0
+87,Jennifer,Berry,female,False,2.0,9.0,Government Officer,91.0,76.0,78.66666666666667,72.0,92.0,67.0,90.0
+88,Yvette,Bridges,female,False,3.0,14.0,Software Engineer,99.0,95.0,83.0,89.0,81.0,63.0,70.0
+89,Robert,Atkins,male,False,3.0,16.0,Stock Investor,93.0,96.0,68.0,84.5,71.5,89.0,100.0
+90,William,Brown,male,False,3.0,29.0,Software Engineer,89.0,75.0,60.0,80.0,62.0,85.0,73.0
+91,Patrick,Parker,male,False,0.0,14.0,Accountant,95.0,78.0,77.5,73.0,36.0,65.0,68.0
+92,James,Santiago,male,False,4.0,10.0,Government Officer,68.0,82.0,95.0,63.0,62.0,98.0,93.0
+93,Robert,Parsons,male,False,5.0,31.0,Software Engineer,98.0,73.0,73.0,77.0,87.0,98.0,83.0
+94,Jacob,Brown,male,False,4.0,34.0,Stock Investor,79.0,92.0,79.0,76.0,84.0,67.0,86.0
+95,Natalie,Robinson,female,False,3.0,3.0,Data Science,78.0,79.0,73.0,96.0,64.0,93.0,85.0
+96,Victoria,Jones,female,False,2.0,34.0,Software Engineer,100.0,98.0,89.0,85.0,81.0,64.0,94.0
+97,Natasha,Hansen,female,False,3.0,2.0,Artist,86.0,76.0,84.0,93.0,76.0,69.0,91.0
+98,Thomas,White,male,False,3.0,4.0,Real Estate Developer,87.0,89.0,93.0,98.0,79.0,72.0,88.0
+99,Derrick,Figueroa,male,True,0.0,28.0,Lawyer,100.0,93.0,85.0,61.0,96.0,83.0,86.0
+100,Kimberly,Ward,female,False,0.0,5.0,Game Developer,85.0,89.0,94.0,69.0,99.0,93.0,98.0
+101,Rhonda,Jones,female,False,2.0,4.0,Artist,87.0,73.0,98.0,91.0,79.0,60.0,77.0
+102,Abigail,Perez,female,False,2.0,25.0,Software Engineer,96.0,80.0,100.0,61.0,81.0,98.0,65.0
+103,James,Yang,male,False,5.0,29.0,Writer,93.0,87.0,64.0,74.0,73.0,90.0,99.0
+104,Stephen,Patton,male,True,6.0,1.0,Artist,90.0,80.0,63.0,82.5,64.0,70.0,79.0
+105,Emma,Wright,female,False,7.0,6.0,Business Owner,65.0,60.0,100.0,91.0,87.0,78.0,99.0
+106,Cynthia,Brown,female,False,2.0,11.0,Real Estate Developer,98.0,97.0,62.0,89.0,62.0,95.0,77.0
+107,Erin,Kelley,female,False,3.0,16.0,Accountant,91.0,80.0,97.0,85.0,94.0,95.0,84.0
+108,Benjamin,Morse,male,False,3.0,31.0,Scientist,86.0,81.0,83.0,81.0,81.0,77.0,86.0
+109,Alexandra,Gibson,female,False,1.0,4.0,Data Science,82.0,93.0,72.0,61.0,61.0,87.0,95.0
+110,Phillip,Allen,male,False,5.0,13.0,Accountant,78.0,69.0,82.0,60.0,64.0,77.0,82.0
+111,Joshua,Gonzalez,male,False,4.0,24.0,Stock Investor,76.0,89.0,89.0,83.0,89.0,90.0,64.0
+112,Erin,Jones,female,False,9.0,2.0,Business Owner,82.0,54.0,85.0,57.0,50.0,54.0,76.0
+113,Charles,Hayes,male,True,2.0,4.0,Business Owner,51.5,85.0,94.0,76.0,57.0,93.0,86.0
+114,Kelsey,Brown,female,False,1.0,22.0,Banker,62.0,75.0,65.0,97.0,61.0,93.5,81.0
+115,Robert,Turner,male,False,6.0,23.0,Business Owner,79.0,65.0,91.0,75.0,64.0,94.0,100.0
+116,Robert,Hill,male,False,2.0,24.0,Data Science,96.0,66.0,70.5,65.0,72.0,84.0,77.0
+117,Alyssa,Ritter,female,False,6.0,1.0,Business Owner,78.0,71.0,50.0,55.0,54.0,97.0,95.0
+118,Beth,Bell,female,False,1.0,19.0,Data Science,68.0,96.0,72.0,70.0,74.0,63.0,75.0
+119,Andrew,Dixon,male,False,1.0,19.0,Software Engineer,93.0,73.0,94.0,65.0,60.0,63.0,93.0
+120,Crystal,Walker,female,False,6.0,5.0,Business Owner,55.0,93.0,67.0,74.0,55.0,60.0,64.0
+121,Jordan,Bennett,female,True,0.0,13.0,Teacher,66.0,90.0,83.0,80.0,76.0,90.0,91.0
+122,Antonio,Caldwell,male,False,4.0,26.0,Doctor,98.0,92.0,91.0,99.0,97.0,88.0,75.0
+123,Jacob,Reyes,male,False,4.0,41.0,Software Engineer,94.0,94.0,94.0,89.0,85.0,86.0,85.0
+124,Wendy,Lewis,female,False,3.0,47.0,Doctor,96.0,100.0,96.0,91.0,91.0,79.0,89.0
+125,Jennifer,Miller,male,False,3.5,9.0,Data Science,69.0,62.0,97.0,89.0,81.0,72.0,71.0
+126,Lisa,Ware,female,False,4.0,7.0,Data Science,77.0,95.0,98.0,69.0,60.0,89.0,71.0
+127,Brian,Lee,male,False,1.0,3.0,Game Developer,89.0,67.0,86.0,87.0,87.0,68.0,78.0
+128,Mario,Taylor,male,False,4.0,14.0,Software Engineer,96.0,67.0,80.0,83.0,86.0,77.0,75.0
+129,Amanda,Williamson,female,False,4.0,26.0,Data Science,82.0,70.0,80.0,70.0,96.0,69.0,86.0
+130,Michael,Miller,male,False,6.0,27.0,Software Engineer,99.0,71.5,64.0,90.0,87.0,68.0,69.0
+131,Amanda,Vasquez,female,True,5.0,25.0,Stock Investor,96.0,73.0,90.0,85.0,63.0,84.0,87.0
+132,Chelsea,Obrien,female,True,4.0,16.0,Software Engineer,95.0,82.0,66.0,63.0,67.0,92.0,69.0
+133,Tina,Perkins,female,False,4.0,27.0,Software Engineer,90.0,63.0,69.0,80.0,99.0,69.0,79.0
+134,Cory,Perez,male,True,6.0,0.0,Business Owner,88.0,52.0,53.0,88.0,85.0,93.0,78.0
+135,Christopher,Jenkins,male,False,1.0,3.0,Designer,87.0,62.0,87.0,96.0,85.0,90.0,82.0
+136,Joanne,Campos,female,False,2.0,6.0,Designer,62.0,83.0,84.0,75.0,83.0,85.0,86.0
+137,David,Patel,male,False,2.0,12.0,Banker,85.0,90.0,80.0,78.0,81.0,96.0,76.0
+138,Michelle,Hill,female,False,1.0,11.0,Banker,79.0,97.0,76.0,67.0,61.0,90.0,95.0
+139,Jessica,Boyd,female,False,4.0,17.0,Software Engineer,90.0,94.0,98.0,96.0,68.0,82.0,81.0
+140,Lawrence,Russell,male,False,2.0,23.0,Doctor,97.0,71.0,82.0,80.0,97.0,93.0,78.0
+141,James,Singh,male,False,0.0,16.0,Software Engineer,88.0,69.0,87.0,81.0,77.0,67.0,93.0
+142,Marc,Villanueva,male,True,2.0,3.0,Artist,89.66666666666667,85.0,77.0,88.5,98.0,63.0,100.0
+143,Cathy,Wilson,female,False,1.0,29.0,Lawyer,91.33333333333333,99.0,79.0,96.0,89.0,97.0,100.0
+144,Adam,Mitchell,male,False,3.0,18.0,Software Engineer,93.0,68.0,76.0,99.0,80.0,80.0,75.0
+145,Sherry,Phillips,female,False,0.0,3.0,Game Developer,92.0,79.0,81.0,61.0,86.0,72.0,88.0
+146,Victor,Jones,male,False,3.0,6.0,Real Estate Developer,83.0,72.0,68.0,94.0,100.0,98.0,83.0
+147,Mark,Young,male,False,8.0,2.0,Business Owner,68.0,97.0,51.0,93.0,68.0,58.0,78.0
+148,Matthew,Jackson,male,False,0.0,34.0,Lawyer,92.0,90.0,65.0,79.0,81.0,87.0,74.0
+149,Tanya,Nichols,female,False,4.0,22.0,Data Science,69.0,91.0,82.0,99.0,94.0,75.0,74.0
+150,Julie,Gray,female,True,5.0,4.0,Business Owner,76.0,72.0,72.0,65.0,82.0,71.0,93.0
+151,Courtney,Perry,female,False,3.0,3.0,Data Science,86.0,92.0,79.0,73.0,73.0,61.0,60.0
+152,Stephen,Rodriguez,male,True,10.0,2.0,Business Owner,51.5,57.0,97.0,56.0,50.0,98.0,83.0
+153,Elizabeth,Robinson,female,False,5.0,18.0,Data Science,57.0,100.0,84.0,72.0,84.0,90.0,82.0
+154,William,Graves,male,False,0.0,8.0,Real Estate Developer,73.0,67.0,82.0,70.0,65.0,68.0,81.0
+155,Nancy,Moore,female,False,1.0,33.0,Software Engineer,89.0,73.0,85.0,84.0,73.0,81.0,98.0
+156,Matthew,Newman,male,False,0.0,13.0,Data Science,96.0,71.0,88.0,74.0,80.0,92.0,65.0
+157,Anita,Moore,female,False,0.0,17.0,Data Science,66.0,99.0,85.0,90.0,76.0,64.0,95.0
+158,Brian,Sanchez,male,True,8.0,1.0,Business Owner,97.0,54.0,62.0,66.0,69.0,69.0,96.0
+159,Dennis,Phillips,male,True,7.0,3.0,Business Owner,51.5,64.0,97.0,61.0,62.0,72.0,65.0
+160,Michael,Rivas,male,True,4.0,33.0,Data Science,88.0,66.0,96.0,82.0,65.0,76.0,79.0
+161,Ryan,Smith,male,False,1.0,12.0,Data Science,92.0,64.0,77.0,61.0,76.0,72.0,87.0
+162,Anthony,Sullivan,male,True,3.0,24.0,Construction Engineer,96.0,76.0,88.0,88.0,65.0,76.0,72.0
+163,Troy,Shepherd,male,False,4.0,33.0,Construction Engineer,86.0,88.0,99.0,79.0,93.0,97.0,91.0
+164,Nicholas,Clayton,male,False,1.0,44.0,Doctor,87.0,100.0,100.0,96.0,95.0,97.0,93.0
+165,Denise,Schneider,female,False,1.0,15.0,Teacher,88.0,72.0,99.5,60.0,90.0,80.0,88.0
+166,Lisa,Silva,female,False,2.0,5.0,Game Developer,92.0,81.0,99.0,98.0,77.0,80.0,73.0
+167,Laura,Reilly,female,True,7.0,5.0,Business Owner,87.0,76.0,71.0,65.0,64.0,81.0,61.0
+168,Amy,Peterson,female,False,5.0,22.0,Data Science,89.0,94.0,67.0,68.0,67.5,92.0,76.0
+169,Fernando,Sexton,male,False,1.0,9.0,Software Engineer,97.0,96.0,66.0,96.0,71.0,97.0,66.0
+170,Evan,Christian,male,False,4.0,34.0,Software Engineer,100.0,62.0,67.0,97.0,73.0,84.0,99.0
+171,Rebecca,Norris,female,False,1.0,34.0,Lawyer,91.0,98.0,76.0,99.0,65.0,98.0,71.0
+172,Erica,Marks,female,False,4.0,25.0,Stock Investor,81.0,87.0,65.0,85.0,74.0,90.5,81.0
+173,Rhonda,Webster,female,False,5.0,31.0,Accountant,82.0,66.0,89.0,76.0,68.0,83.0,79.0
+174,John,Bennett,male,False,7.5,33.0,Lawyer,100.0,96.0,75.0,68.0,77.0,97.0,81.0
+175,Amanda,Murphy,female,False,10.0,3.0,Business Owner,84.0,100.0,80.0,83.0,57.0,81.0,85.5
+176,Jeremy,Barnes,male,False,2.0,20.0,Data Science,68.0,100.0,89.0,75.0,84.0,78.0,90.0
+177,John,Brown,male,False,3.0,15.0,Accountant,97.0,92.0,95.0,75.0,95.0,90.0,83.0
+178,Traci,Boyd,male,False,3.0,26.0,Banker,76.0,94.0,77.0,88.0,85.0,91.0,61.0
+179,Elizabeth,Butler,female,False,5.0,35.0,Software Engineer,91.0,99.0,94.0,94.0,91.0,98.0,89.0
+180,Alex,Clark,male,False,4.0,12.0,Construction Engineer,85.0,73.0,89.0,73.0,97.0,66.0,79.0
+181,Christopher,Wolfe,male,False,2.0,5.0,Data Science,68.0,69.0,86.0,87.0,72.0,80.0,93.0
+182,Jason,Bell,male,False,1.0,31.0,Lawyer,73.0,79.5,75.0,70.0,100.0,86.0,62.0
+183,Victoria,Donaldson,female,False,3.0,28.0,Data Science,65.0,90.0,75.0,96.0,91.0,93.0,85.0
+184,Logan,Cox,male,False,8.0,5.0,Business Owner,51.5,79.0,75.0,86.0,91.0,88.0,77.0
+185,Rachel,Hill,female,False,1.0,33.0,Software Engineer,92.0,84.0,85.0,77.0,81.0,69.0,95.0
+186,Jenny,Lloyd,female,False,3.0,2.0,Artist,69.0,78.0,69.0,70.0,100.0,88.0,85.0
+187,Joan,Cohen,female,False,5.0,9.0,Real Estate Developer,78.0,99.0,64.0,99.0,65.0,84.0,80.0
+188,Kimberly,Lopez,female,True,2.0,0.0,Software Engineer,92.0,62.0,86.0,97.0,54.0,86.5,73.5
+189,Steven,Walker,male,False,5.0,26.0,Data Science,93.5,77.0,91.0,96.0,100.0,89.0,67.0
+190,Sonia,Bowers,female,False,5.0,30.0,Scientist,95.0,79.0,98.0,95.0,89.0,99.0,63.5
+191,Penny,Perez,female,False,7.0,1.0,Game Developer,99.0,82.0,93.0,83.0,92.0,90.0,60.0
+192,Mike,Harris,male,False,1.0,26.0,Software Engineer,96.0,66.0,79.0,80.0,88.0,61.0,85.0
+193,Vanessa,Sweeney,female,False,2.0,2.0,Game Developer,85.0,90.0,85.0,74.0,96.0,71.0,80.0
+194,Adam,Edwards,male,False,5.0,9.0,Stock Investor,91.0,94.0,82.0,100.0,68.0,66.0,69.0
+195,Angelica,Johnson,female,False,2.0,30.0,Scientist,92.5,64.0,93.0,80.0,82.0,70.0,94.0
+196,Tiffany,Hernandez,female,False,3.0,24.0,Software Engineer,94.0,73.0,61.0,68.0,65.0,85.0,67.0
+197,Mark,Myers,male,False,4.0,21.0,Software Engineer,95.0,69.0,62.0,87.0,84.0,83.0,64.0
+198,Erica,Cochran,female,False,2.5,14.0,Teacher,69.0,90.0,83.0,91.5,83.0,91.0,67.0
+199,Karen,Watson,female,False,1.0,24.0,Software Engineer,95.0,72.0,94.0,96.0,91.0,61.0,94.0
+200,Kathryn,Frazier,female,False,3.0,34.0,Lawyer,94.0,88.0,65.0,88.0,60.0,81.0,78.0
+201,Anthony,Jackson,male,False,1.0,34.0,Accountant,82.0,81.0,100.0,81.0,60.0,79.0,96.0
+202,Jordan,Perez,male,False,6.0,25.0,Software Engineer,99.0,73.0,91.0,91.0,93.0,80.0,100.0
+203,Jennifer,Burgess,female,False,3.0,16.0,Accountant,85.0,62.0,84.0,80.0,37.0,80.0,71.0
+204,Christina,Davis,female,False,1.0,21.0,Accountant,100.0,87.0,60.0,92.0,46.0,67.0,96.0
+205,April,Ryan,female,False,1.0,1.0,Artist,98.0,95.0,90.0,81.0,82.0,86.0,98.0
+206,Maxwell,Davis,male,False,3.0,17.0,Software Engineer,97.0,78.0,81.0,67.0,90.0,95.0,79.0
+207,Matthew,Guzman,male,False,5.0,0.0,Data Science,99.0,86.0,79.0,94.0,97.0,77.0,92.0
+208,Robert,Mayer,male,False,3.0,12.0,Accountant,99.0,73.0,77.0,74.0,62.0,68.0,99.0
+209,Amanda,Willis,female,False,2.0,22.0,Banker,75.0,83.0,70.0,71.0,86.0,95.0,76.0
+210,Michele,Thomas,female,False,1.0,14.0,Teacher,63.0,80.0,99.0,78.0,60.0,84.0,86.0
+211,Tim,Turner,male,False,0.0,41.0,Doctor,96.0,88.0,90.0,100.0,72.0,87.0,96.0
+212,Joe,Strickland,male,False,4.0,32.0,Construction Engineer,91.0,73.0,86.0,73.0,84.0,60.0,71.0
+213,Trevor,Cruz,male,True,1.0,4.0,Business Owner,52.0,58.0,60.0,97.0,93.0,89.0,68.0
+214,Melissa,Roberts,female,False,1.0,22.0,Doctor,99.0,71.0,80.0,82.0,95.0,64.0,64.0
+215,Tammy,Miller,female,False,3.0,17.0,Banker,84.0,62.0,92.0,74.0,73.0,98.0,91.0
+216,Chad,Morgan,male,False,2.0,2.0,Artist,100.0,90.0,82.0,79.0,94.0,83.0,78.0
+217,Samantha,Maldonado,female,False,4.0,33.0,Banker,82.0,71.0,93.0,90.0,90.0,76.0,97.0
+218,Marie,Martin,female,False,5.0,29.0,Banker,75.0,88.0,65.0,80.0,76.0,94.0,97.0
+219,Theresa,Tucker,female,True,1.0,27.0,Data Science,66.0,71.0,94.0,72.0,96.0,70.0,63.0
+220,Joseph,Morris,male,False,6.0,34.0,Banker,99.0,88.0,72.0,76.0,68.0,92.0,72.0
+221,Charles,Parker,male,False,3.0,2.0,Real Estate Developer,99.0,76.0,94.0,88.0,75.0,66.0,84.0
+222,Rachel,Alvarez,female,False,3.0,22.0,Software Engineer,95.0,87.0,79.0,95.0,84.0,90.0,74.0
+223,Charles,Robertson,male,False,7.0,33.0,Software Engineer,99.0,61.0,75.0,68.0,66.0,90.0,99.0
+224,Steven,York,male,False,5.0,17.0,Designer,65.0,72.0,96.0,69.0,78.0,93.0,72.0
+225,Robert,Dougherty,male,False,7.0,4.0,Business Owner,85.0,55.0,74.0,71.0,66.0,50.0,99.0
+226,Vanessa,Wheeler,female,False,7.0,3.5,Business Owner,69.0,78.0,57.0,72.0,71.0,96.0,87.0
+227,Emily,Mcclure,female,False,7.0,3.0,Business Owner,75.0,76.0,88.0,65.0,97.0,83.0,91.5
+228,Angela,Thomas,female,False,7.0,17.0,Software Engineer,91.0,78.0,72.0,69.0,77.0,91.0,96.0
+229,Roberto,Evans,male,False,3.0,6.0,Real Estate Developer,76.5,71.0,61.0,98.0,89.0,85.0,80.0
+230,Christopher,Perez,male,False,7.0,9.0,Data Science,62.0,64.0,65.0,86.0,67.0,94.0,68.0
+231,William,Torres,male,True,2.0,35.0,Software Engineer,87.0,91.0,76.0,94.0,100.0,87.0,89.0
+232,Lisa,Gardner,female,False,3.0,21.0,Software Engineer,97.0,88.0,87.0,61.0,86.0,92.0,94.0
+233,Catherine,Owens,female,False,1.0,7.0,Government Officer,97.0,92.0,79.0,88.0,92.0,99.0,85.0
+234,Keith,Summers,male,False,5.0,16.0,Designer,98.0,79.5,92.0,84.0,90.0,90.0,71.0
+235,Linda,Adams,female,False,1.0,20.0,Software Engineer,96.0,67.0,88.0,95.0,82.0,75.0,84.0
+236,Michael,Wright,male,True,7.0,0.0,Business Owner,98.0,89.0,81.0,56.0,72.0,74.0,94.0
+237,Kyle,James,male,False,2.0,12.0,Lawyer,87.0,82.0,95.0,81.0,85.0,84.0,84.5
+238,Christopher,Cook,male,False,0.0,24.0,Construction Engineer,96.0,80.0,86.0,94.0,63.0,72.0,75.0
+239,John,Conley,male,False,2.0,30.0,Data Science,98.0,74.0,77.0,79.0,81.0,76.0,91.0
+240,David,Barnett,male,False,6.0,20.0,Software Engineer,100.0,72.0,99.0,64.0,70.0,84.0,67.0
+241,Peter,Garner,male,False,0.0,27.0,Software Engineer,91.0,81.0,91.0,76.0,100.0,92.0,76.0
+242,Douglas,Stewart,male,False,6.0,2.0,Business Owner,87.0,62.0,87.5,64.0,63.0,61.0,85.0
+243,Heidi,Jones,female,False,6.0,16.0,Banker,75.0,95.0,84.0,87.0,78.0,82.0,86.0
+244,Jeremy,Daniels,male,True,1.0,27.0,Banker,86.0,78.5,61.0,91.5,94.0,92.0,65.0
+245,Dustin,Dodson,male,False,4.0,24.0,Accountant,94.0,62.0,97.0,96.0,62.0,68.0,69.0
+246,Christopher,Cohen,male,False,4.0,23.0,Accountant,99.0,64.0,92.0,78.0,36.0,78.0,88.0
+247,Willie,Ellis,male,False,1.0,15.0,Government Officer,84.0,91.0,94.0,66.0,78.0,71.0,93.0
+248,Robert,Hawkins,male,False,3.0,25.0,Stock Investor,92.0,81.0,68.0,96.0,99.0,92.0,79.0
+249,Stacy,Jordan,female,False,2.0,32.0,Software Engineer,95.0,84.0,95.0,72.0,95.5,80.0,83.0
+250,Robert,Swanson,male,False,3.0,35.0,Lawyer,90.0,88.0,94.0,99.0,92.0,87.0,97.0
+251,Holly,Henderson,female,False,3.0,3.0,Artist,93.0,100.0,87.0,66.0,85.0,96.0,87.0
+252,Debra,Valdez,female,False,2.0,28.0,Designer,69.0,63.0,88.0,73.0,83.0,74.0,94.0
+253,Vincent,Robertson,male,False,1.0,3.0,Game Developer,97.0,80.0,80.0,65.0,91.0,67.0,84.0
+254,Karen,Spencer,female,False,3.0,21.0,Accountant,76.0,72.0,80.0,92.0,41.0,90.0,78.0
+255,Nathan,Riley,male,False,5.0,35.0,Data Science,85.0,85.0,92.0,86.0,99.0,86.0,93.0
+256,Andrea,Sutton,female,False,7.0,24.5,Software Engineer,91.0,87.0,89.0,97.0,86.0,87.0,100.0
+257,Tracey,Turner,female,False,7.0,14.0,Accountant,82.0,95.0,92.0,62.0,73.0,75.0,93.0
+258,Tammy,Olsen,female,True,7.0,1.0,Business Owner,59.0,56.0,87.0,97.0,62.0,74.0,61.0
+259,Sheila,Wilkinson,female,False,9.0,0.0,Business Owner,78.0,71.0,73.0,51.0,80.0,84.0,65.0
+260,Nathan,Padilla,male,False,2.0,12.0,Construction Engineer,82.0,81.0,82.0,65.0,76.0,95.0,62.0
+261,Sarah,Santiago,female,False,3.0,35.0,Software Engineer,86.0,91.0,92.0,96.0,90.0,91.5,90.0
+262,Christopher,Cruz,male,False,4.0,2.0,Artist,76.0,93.0,65.0,95.0,76.0,88.0,88.0
+263,Nicholas,Sanders,male,True,2.0,16.0,Data Science,79.0,68.0,63.0,72.0,81.0,67.0,67.0
+264,Jessica,Waters,female,False,3.5,31.0,Lawyer,84.0,96.0,77.0,76.0,80.0,97.0,80.0
+265,James,Miller,male,False,5.0,4.0,Business Owner,89.0,66.0,80.0,77.0,60.0,88.0,71.5
+266,Adam,Kane,male,False,3.0,19.0,Data Science,97.0,94.0,81.0,97.0,79.0,86.0,63.0
+267,Patricia,Gonzalez,female,False,3.0,15.0,Banker,100.0,86.0,74.0,96.0,80.0,99.0,76.0
+268,Whitney,Holmes,female,False,1.0,30.0,Software Engineer,96.0,68.0,87.0,96.0,91.0,68.0,65.0
+269,Rachel,Hamilton,female,False,7.0,17.0,Banker,94.0,64.0,100.0,71.0,84.0,92.0,99.0
+270,Melissa,Marshall,female,False,2.0,23.0,Software Engineer,98.0,68.0,80.0,75.0,80.0,81.0,60.0
+271,Jacob,Henderson,male,False,1.0,23.666666666666668,Software Engineer,53.0,71.0,98.0,95.0,94.0,71.0,77.0
+272,Melissa,Huerta,female,False,7.0,24.333333333333332,Business Owner,51.5,64.0,58.0,66.0,87.0,62.0,68.0
+273,Kevin,Camacho,male,False,0.0,25.0,Data Science,85.0,70.0,73.0,95.0,100.0,70.0,94.0
+274,Anthony,Martinez,male,True,10.0,1.0,Business Owner,51.5,91.0,67.0,79.0,58.0,52.0,75.0
+275,Randy,Rodriguez,male,False,1.0,24.0,Lawyer,90.0,89.0,82.0,74.0,67.0,92.0,82.0
+276,Patrick,Vazquez,male,False,1.0,15.0,Software Engineer,100.0,92.0,90.0,82.5,73.0,68.0,70.0
+277,Kim,Flores,female,True,7.0,1.0,Business Owner,95.0,73.0,61.0,91.0,84.0,92.0,94.0
+278,Robert,Salazar,male,False,1.0,33.0,Lawyer,76.0,81.0,96.0,74.0,75.0,85.5,98.0
+279,Victoria,Vasquez,female,False,1.0,11.0,Designer,71.0,98.0,96.0,60.0,90.0,79.0,72.0
+280,Ricardo,Macias,male,False,3.0,10.0,Banker,95.0,60.0,87.0,71.0,91.0,84.0,98.0
+281,Brandi,Bauer,female,False,7.0,15.0,Software Engineer,92.0,88.0,76.0,93.0,69.0,75.0,97.0
+282,Jorge,Roth,male,False,5.0,34.0,Scientist,88.5,95.0,96.0,84.5,89.0,64.0,91.0
+283,Benjamin,Davis,male,False,3.0,30.0,Lawyer,85.0,94.0,83.0,76.0,77.0,81.0,92.0
+284,Nancy,Pierce,female,True,4.0,4.0,Artist,82.0,85.0,75.0,92.0,76.0,95.0,85.0
+285,Catherine,Weiss,female,False,2.0,28.0,Stock Investor,98.0,77.0,94.0,63.0,69.0,88.0,76.5
+286,Jacob,Perez,male,False,5.0,29.0,Doctor,93.0,96.0,94.0,84.0,91.0,67.0,68.0
+287,Penny,Zuniga,female,False,7.0,30.0,Lawyer,84.0,97.0,60.0,100.0,83.0,88.0,94.0
+288,Anthony,Cox,male,False,4.0,31.0,Data Science,81.0,95.0,76.0,60.0,61.0,98.0,77.0
+289,Angela,Nelson,female,False,8.0,1.0,Software Engineer,62.0,64.0,84.0,60.333333333333336,78.0,51.0,62.0
+290,Lisa,White,female,False,6.0,2.0,Software Engineer,92.0,70.0,60.0,60.666666666666664,87.0,90.0,86.0
+291,Robin,Parker,female,False,2.0,3.0,Teacher,64.0,93.0,61.0,61.0,74.0,94.0,64.0
+292,Cynthia,Shields,female,True,1.0,4.0,Game Developer,89.0,67.0,97.0,67.0,75.0,94.0,93.0
+293,Pamela,Wilkinson,female,False,8.0,32.0,Accountant,99.0,88.0,84.0,87.0,36.0,96.0,86.0
+294,Brenda,Nichols,female,False,2.0,12.0,Banker,95.0,82.0,93.0,99.0,66.0,93.0,86.0
+295,Laura,Rodriguez,female,True,6.0,5.0,Designer,72.0,92.0,67.0,100.0,70.0,94.0,81.0
+296,Julie,Carey,female,False,2.0,15.0,Government Officer,68.0,80.5,68.0,90.0,68.0,99.0,77.0
+297,Barbara,Andrews,female,False,3.0,31.0,Software Engineer,92.0,69.0,78.0,68.0,70.0,80.0,73.0
+298,Tracy,Johnson,male,False,2.0,2.0,Game Developer,97.0,74.0,97.0,60.0,77.0,90.0,97.0
+299,Sarah,Oconnor,female,False,1.0,2.0,Data Science,81.0,92.0,94.0,77.0,84.0,63.0,64.0
+300,Joseph,Landry,male,False,1.0,20.0,Software Engineer,88.0,60.0,81.0,85.0,87.0,90.0,76.0
+301,Terry,Chen,male,False,1.0,11.0,Stock Investor,76.0,82.0,70.0,72.0,78.0,60.0,81.0
+302,Heather,Faulkner,female,False,10.0,26.0,Banker,77.0,62.0,97.0,71.5,74.0,98.0,95.0
+303,Wanda,Baxter,female,False,3.0,22.0,Accountant,89.0,81.0,99.0,71.0,67.0,74.0,89.0
+304,Amanda,Davis,female,False,1.0,13.0,Government Officer,65.0,69.0,66.0,65.0,90.0,76.0,60.0
+305,Gina,Powell,female,True,10.0,4.0,Business Owner,71.0,64.5,76.0,63.0,70.0,61.0,60.0
+306,Sabrina,Hall,female,False,5.0,6.5,Banker,77.0,60.0,61.0,91.0,62.0,78.0,91.0
+307,Lauren,Miller,female,False,0.0,9.0,Software Engineer,66.0,70.0,88.0,70.0,62.0,84.0,75.0
+308,Jessica,Diaz,female,False,5.0,43.0,Doctor,90.0,96.0,100.0,87.0,100.0,90.0,89.0
+309,Ashley,Garcia,female,False,2.0,1.0,Real Estate Developer,73.0,87.0,90.0,96.0,61.0,61.0,76.0
+310,Miranda,Johnson,female,False,2.0,19.0,Software Engineer,89.0,64.0,74.0,97.0,95.0,77.0,88.0
+311,Tracy,Johnston,female,True,4.0,2.0,Business Owner,72.0,55.0,54.0,62.0,75.0,79.0,96.0
+312,Erik,Butler,male,False,1.0,34.0,Scientist,87.0,76.5,89.0,88.0,93.0,87.0,70.0
+313,Tiffany,Jones,female,False,4.0,22.5,Scientist,83.5,98.0,96.0,85.0,81.0,78.5,90.0
+314,Brandy,Campbell,female,False,4.0,11.0,Teacher,80.0,85.0,98.0,99.0,92.0,70.0,96.0
+315,Joel,Hicks,male,False,2.0,15.5,Data Science,85.0,87.0,87.0,90.0,91.0,91.0,85.0
+316,John,Miller,male,False,4.0,20.0,Software Engineer,92.0,93.0,74.0,76.0,79.0,65.0,74.0
+317,Nancy,Jones,female,True,0.0,22.0,Data Science,63.0,60.0,92.0,88.0,90.0,68.0,100.0
+318,Jody,Mueller,female,False,3.0,2.0,Game Developer,99.0,99.0,87.0,80.0,89.0,78.0,87.0
+319,Steven,Fox,male,False,7.0,1.0,Business Owner,87.0,88.0,51.0,96.0,77.0,71.0,61.0
+320,Taylor,Klein,female,False,4.0,34.0,Software Engineer,87.0,84.0,62.0,76.0,89.0,83.0,93.0
+321,David,Barron,male,True,6.0,17.0,Software Engineer,90.0,75.0,71.0,64.0,97.0,89.0,88.0
+322,Kevin,Thompson,male,False,6.0,34.0,Doctor,94.0,83.0,99.0,100.0,94.0,91.0,69.0
+323,Andrea,Walters,female,True,4.5,25.0,Data Science,86.0,76.0,81.0,83.0,81.0,70.0,65.0
+324,David,Wright,male,False,3.0,8.0,Data Science,96.0,72.5,95.0,78.0,79.0,65.0,86.0
+325,Anthony,Oconnor,male,False,3.0,4.0,Data Science,75.0,69.0,85.0,73.0,79.0,93.0,74.0
+326,Laura,Miller,female,False,1.0,26.0,Lawyer,74.0,92.0,81.0,79.0,74.0,96.0,86.0
+327,Steven,Barrett,male,False,1.0,13.0,Writer,96.0,91.0,96.0,69.0,70.0,99.0,70.0
+328,Miranda,Ruiz,female,False,1.0,4.0,Government Officer,79.0,77.0,62.0,98.0,76.0,99.0,82.0
+329,Matthew,Anderson,male,False,2.0,27.0,Lawyer,70.0,88.0,60.0,68.0,66.0,82.0,60.0
+330,Kenneth,Flores,male,False,5.0,32.0,Data Science,79.0,91.0,62.0,87.0,80.0,65.0,94.0
+331,Sydney,Johnson,female,False,1.0,25.0,Software Engineer,91.0,65.0,86.0,66.0,88.0,76.5,60.0
+332,Carla,Lewis,female,False,1.0,13.0,Designer,90.0,72.0,86.0,61.0,78.0,88.0,74.0
+333,Jeffrey,Shannon,male,False,1.0,31.0,Construction Engineer,87.0,85.5,86.0,60.0,80.0,78.0,96.0
+334,Angela,Park,female,False,3.0,8.0,Teacher,69.0,99.0,78.0,85.0,98.0,86.0,73.0
+335,Brandon,Smith,male,True,9.0,0.0,Business Owner,66.0,99.0,50.0,62.0,97.0,60.0,84.0
+336,Kenneth,Moody,male,False,7.0,6.0,Government Officer,65.0,95.0,78.0,65.0,74.0,69.0,63.0
+337,Scott,Hughes,male,False,2.0,7.0,Government Officer,83.0,81.0,88.0,82.0,97.0,83.0,74.0
+338,Cody,Jimenez,male,False,1.0,32.0,Lawyer,100.0,89.0,95.0,63.0,67.0,92.0,75.0
+339,Allen,Farmer,male,False,5.0,30.0,Software Engineer,85.0,70.0,78.0,66.0,69.0,62.0,100.0
+340,James,Young,male,False,9.0,4.0,Business Owner,51.5,98.0,95.0,66.0,84.0,83.0,100.0
+341,Laura,Dawson,female,False,5.0,15.0,Government Officer,73.0,75.0,94.0,82.0,71.0,90.0,75.0
+342,Donald,Carson,male,False,2.0,2.0,Game Developer,95.0,83.0,96.0,97.0,72.0,77.0,61.0
+343,Wayne,Lane,male,False,8.0,32.0,Lawyer,96.0,95.0,61.0,72.0,71.0,83.0,96.0
+344,Robert,Johnson,male,False,2.0,24.0,Construction Engineer,94.0,72.0,96.0,93.0,93.0,79.0,64.0
+345,Melissa,Le,female,False,1.0,18.0,Teacher,92.0,69.0,69.0,60.0,90.0,88.0,95.0
+346,David,Rice,male,True,10.0,5.0,Business Owner,56.0,52.0,76.0,95.0,54.0,91.5,85.0
+347,Dawn,Gomez,female,True,3.0,10.5,Banker,85.0,74.0,65.0,76.0,100.0,95.0,68.0
+348,Ricky,Nichols,male,False,1.0,16.0,Designer,65.0,90.0,68.0,99.0,74.0,82.0,86.0
+349,Henry,Pitts,male,False,1.0,15.0,Writer,64.0,81.0,95.0,87.0,86.0,91.0,80.0
+350,Christopher,Price,male,False,2.0,26.0,Software Engineer,70.0,88.0,94.0,67.0,62.0,66.0,96.0
+351,Aimee,Adams,female,False,3.0,15.0,Teacher,76.0,64.0,64.0,60.0,75.0,92.0,61.0
+352,Tammy,Barry,female,False,1.0,5.0,Game Developer,97.0,76.0,91.0,76.0,89.0,60.0,85.0
+353,Ryan,Hull,male,False,1.0,14.0,Data Science,95.0,98.0,98.0,83.0,77.0,93.0,83.0
+354,Samuel,Jackson,male,False,4.0,1.0,Game Developer,85.0,64.0,90.0,94.0,68.0,97.0,61.0
+355,Joshua,Smith,male,False,5.0,10.0,Construction Engineer,86.0,91.0,96.0,60.0,91.0,73.0,88.0
+356,Sydney,Stevenson,female,False,6.0,5.0,Business Owner,100.0,58.0,58.0,100.0,60.0,52.0,82.0
+357,Christopher,Rios,male,False,2.0,26.0,Data Science,85.5,77.0,66.0,100.0,88.0,77.0,62.0
+358,Brenda,Collins,female,False,2.0,26.0,Lawyer,71.0,81.0,99.0,74.0,74.0,82.0,67.0
+359,Diana,Griffin,female,False,2.0,14.0,Government Officer,80.0,94.0,97.0,83.0,84.0,77.0,79.0
+360,Gary,Gray,male,False,7.0,21.0,Construction Engineer,91.0,76.0,96.0,77.0,89.5,64.0,83.0
+361,Kimberly,Torres,male,False,2.0,32.0,Software Engineer,91.0,87.0,88.0,82.0,95.0,70.0,87.0
+362,Jeffrey,Booker,male,False,0.0,30.0,Software Engineer,100.0,83.0,81.0,100.0,66.0,98.0,97.0
+363,Nicole,Buchanan,female,False,3.0,13.0,Teacher,92.0,79.0,71.0,65.0,99.0,91.0,98.0
+364,Kristin,Johnson,female,False,7.0,33.0,Banker,89.0,76.0,95.0,83.0,84.0,96.0,61.0
+365,Emily,Bell,female,False,3.0,15.0,Accountant,93.0,92.0,92.0,76.0,49.0,93.0,75.0
+366,Francis,Nelson,male,False,10.0,13.0,Data Science,81.0,64.0,67.0,74.0,72.5,94.0,96.0
+367,Tracy,Harris,male,False,2.0,11.0,Designer,70.0,73.0,70.0,67.0,96.0,86.0,87.5
+368,Sheila,Sosa,female,False,2.0,30.0,Data Science,61.0,70.0,89.0,97.0,60.0,79.0,79.0
+369,Ashley,Mendez,female,False,7.0,2.0,Business Owner,62.0,53.0,78.0,77.0,59.0,95.0,80.0
+370,Matthew,Griffin,male,False,3.0,4.0,Stock Investor,83.0,61.0,79.0,99.0,66.0,60.0,76.0
+371,Timothy,Mann,male,False,3.0,32.0,Software Engineer,85.0,96.0,87.0,63.0,69.0,69.0,81.0
+372,Christine,Foster,female,True,7.0,0.0,Business Owner,83.0,55.0,87.0,74.0,73.0,77.0,61.0
+373,Julie,Yates,female,False,2.0,4.0,Business Owner,73.0,95.0,54.0,94.0,99.0,58.0,94.0
+374,William,Ballard,male,True,10.0,0.0,Business Owner,61.0,83.5,73.0,78.0,77.0,97.0,96.0
+375,Kristen,Adams,female,False,5.0,21.0,Data Science,77.0,72.0,81.0,63.0,69.0,73.0,93.0
+376,Chelsea,Mitchell,female,False,2.0,29.0,Writer,77.0,83.0,65.0,91.0,71.0,76.0,90.0
+377,Patrick,Everett,male,False,3.0,32.0,Data Science,99.0,94.0,94.0,62.0,68.0,79.0,68.0
+378,Carla,Parker,female,False,7.0,14.0,Data Science,73.0,69.0,94.0,78.0,76.0,63.0,71.0
+379,Casey,Galvan,male,False,1.0,25.0,Lawyer,95.0,89.0,96.0,89.0,60.0,99.0,93.0
+380,Eric,Moran,male,False,7.0,4.0,Data Science,94.0,79.0,92.0,100.0,93.0,63.0,98.0
+381,Tabitha,Hudson,female,False,2.0,32.0,Stock Investor,75.0,83.0,85.0,65.0,76.0,94.0,60.0
+382,Lance,Salazar,male,False,2.0,7.0,Data Science,66.0,83.0,77.0,91.0,84.0,74.0,62.0
+383,Melissa,Williamson,female,True,1.0,22.0,Software Engineer,91.0,79.0,89.0,74.0,79.0,74.0,61.0
+384,James,Castro,male,False,5.0,3.0,Data Science,81.0,61.0,75.0,65.0,90.0,92.0,80.0
+385,Joseph,Johnson,male,True,8.0,1.0,Business Owner,71.0,69.0,69.0,67.0,70.0,78.0,66.0
+386,Gene,Woodward,male,False,4.0,23.0,Writer,77.0,94.0,97.0,77.0,63.0,98.0,98.0
+387,Patricia,Watson,female,False,0.0,42.0,Doctor,91.0,87.0,93.0,85.0,98.0,85.0,95.0
+388,John,Carey,male,False,1.0,30.0,Scientist,83.0,98.0,100.0,93.0,100.0,77.0,76.0
+389,Sara,Cochran,female,False,1.0,1.0,Business Owner,75.0,51.0,70.0,84.0,66.0,64.0,88.0
+390,Jamie,Suarez,female,True,3.0,17.0,Software Engineer,86.0,96.0,68.0,71.0,86.0,94.0,89.0
+391,Steven,Frazier,male,False,2.0,48.0,Doctor,86.0,88.0,89.0,89.0,98.0,89.0,96.0
+392,Nicholas,Hart,male,False,4.0,24.0,Software Engineer,85.0,67.0,60.0,82.0,77.0,72.0,72.0
+393,Cheryl,Arias,female,False,6.0,31.0,Writer,92.5,81.0,80.0,88.0,78.0,94.0,85.0
+394,Marc,Brock,male,True,7.0,0.0,Business Owner,100.0,65.0,67.0,61.0,76.0,58.0,84.0
+395,Timothy,Perez,male,False,9.0,2.0,Business Owner,79.0,86.0,97.0,60.0,66.0,74.0,96.0
+396,Courtney,Rodriguez,female,False,1.0,24.0,Software Engineer,99.0,97.0,68.0,85.0,86.0,85.0,73.0
+397,Samantha,Clark,female,False,7.0,2.0,Business Owner,51.5,65.0,97.0,100.0,56.0,73.0,95.0
+398,Francisco,Reilly,male,False,0.0,32.0,Software Engineer,85.0,97.0,88.0,61.0,67.5,80.0,84.0
+399,Denise,Young,female,False,2.0,4.0,Government Officer,85.0,68.0,89.0,64.0,79.0,66.0,66.0
+400,Darrell,Williams,male,False,4.0,32.0,Software Engineer,85.0,87.0,91.0,63.0,95.0,88.0,62.0
+401,Andrew,Smith,male,False,3.0,16.0,Stock Investor,99.0,86.0,90.0,100.0,96.0,77.0,60.0
+402,Teresa,Stafford,female,False,1.0,20.0,Banker,84.0,92.0,63.0,91.0,89.0,92.0,76.0
+403,Cory,Harris,male,False,4.0,28.0,Construction Engineer,85.0,72.0,87.0,72.0,68.0,85.0,78.0
+404,Douglas,Irwin,male,False,7.0,30.0,Software Engineer,100.0,79.0,92.0,92.0,67.0,68.0,70.0
+405,Deborah,Miller,female,False,3.0,17.0,Banker,86.0,61.0,68.0,91.0,60.0,86.0,62.0
+406,Autumn,Hernandez,female,False,5.0,25.0,Data Science,79.0,70.0,71.0,95.0,79.0,77.0,68.0
+407,Paul,Serrano,male,False,5.0,18.0,Accountant,87.5,82.0,76.0,71.0,70.0,89.0,76.0
+408,Matthew,Griffin,male,True,1.0,23.0,Software Engineer,96.0,63.0,69.0,67.0,69.0,92.0,77.0
+409,Evan,Holmes,male,False,4.0,23.0,Software Engineer,100.0,73.5,75.0,74.0,80.0,94.0,74.0
+410,Cynthia,Baker,female,False,6.0,21.0,Software Engineer,88.0,84.0,87.0,97.0,94.0,87.0,85.0
+411,Sandra,Melendez,female,False,3.0,27.0,Software Engineer,96.0,76.0,98.0,89.0,93.0,85.0,75.0
+412,Claudia,Munoz,female,False,5.0,14.0,Software Engineer,92.0,66.0,96.0,94.5,87.0,88.5,61.0
+413,Christopher,Nguyen,male,False,2.0,37.0,Doctor,87.0,93.0,99.0,100.0,97.0,92.0,90.0
+414,David,Jennings,male,False,3.0,29.0,Accountant,95.0,82.0,74.0,87.0,81.5,61.0,88.0
+415,Joel,Morris,male,True,6.0,4.0,Business Owner,51.5,76.0,71.0,71.0,66.0,54.0,91.0
+416,Rhonda,Bradley,female,False,5.0,16.0,Banker,78.0,89.0,68.0,63.0,81.0,92.0,97.0
+417,Melissa,Brown,female,False,4.0,30.0,Software Engineer,95.0,78.0,93.0,85.0,48.0,68.0,85.0
+418,Matthew,Kramer,male,True,7.0,27.0,Business Owner,57.0,56.0,53.0,75.0,98.0,92.0,73.0
+419,Austin,Bass,male,False,3.0,24.0,Software Engineer,86.0,99.0,95.0,94.0,92.0,90.0,77.0
+420,Jennifer,West,female,False,2.0,35.0,Writer,92.0,97.0,100.0,91.0,95.0,90.0,95.0
+421,Patricia,Mccormick,female,False,1.0,14.0,Teacher,69.0,69.0,84.0,100.0,69.0,77.0,87.0
+422,Sandra,Jacobs,female,False,1.0,3.0,Designer,91.0,62.0,75.0,60.0,82.0,91.0,96.0
+423,Jasmine,Clark,female,False,4.0,15.0,Accountant,79.0,79.0,97.0,78.0,36.0,99.0,84.0
+424,Jeffrey,Young,male,False,5.0,23.0,Software Engineer,93.0,79.0,80.0,75.5,91.0,68.0,71.0
+425,Jason,Hernandez,male,False,6.0,19.0,Data Science,90.0,79.0,90.0,73.0,76.0,68.0,95.0
+426,Christopher,Hamilton,male,False,3.0,33.0,Doctor,99.0,68.0,100.0,95.0,95.0,88.0,83.0
+427,Monique,Peterson,female,False,0.0,14.0,Banker,90.0,69.0,81.0,92.0,65.0,89.0,69.0
+428,Jill,Sexton,female,False,0.5,0.0,Artist,71.0,84.0,66.0,75.0,93.0,84.0,72.5
+429,Jennifer,Kemp,female,False,1.0,34.0,Lawyer,98.0,93.0,67.0,74.0,81.0,87.0,76.0
+430,David,Harris,male,False,5.0,33.0,Software Engineer,94.0,91.0,83.0,94.0,93.0,95.0,93.0
+431,Cheryl,Snyder,female,False,7.0,7.0,Stock Investor,92.0,89.0,79.0,76.0,86.0,61.0,81.0
+432,Nathan,Armstrong,male,False,2.0,18.0,Software Engineer,100.0,96.0,74.0,61.0,87.0,94.0,60.0
+433,Patrick,Ryan,male,False,9.0,4.0,Business Owner,51.5,55.0,86.0,51.0,54.0,94.0,61.0
+434,Christian,Wilkins,male,False,6.0,10.0,Real Estate Developer,63.0,87.0,71.0,68.0,66.0,67.0,99.0
+435,Clinton,Martin,male,True,5.5,22.0,Software Engineer,89.0,83.0,89.0,91.0,94.0,93.0,69.0
+436,Adriana,Sandoval,female,False,5.0,28.0,Stock Investor,88.0,90.0,93.0,81.0,88.0,90.0,74.0
+437,Jeremy,Harvey,male,False,2.0,2.0,Real Estate Developer,90.0,87.0,67.0,97.0,62.0,70.0,79.0
+438,Caitlin,Murillo,female,False,2.5,0.0,Business Owner,92.0,86.0,88.0,75.0,60.0,50.0,79.0
+439,Andrew,Green,male,False,3.0,24.0,Doctor,80.0,60.0,100.0,70.0,64.5,75.0,94.0
+440,Rodney,Bennett,male,False,2.0,15.0,Construction Engineer,92.0,63.0,91.0,65.0,69.0,94.0,98.0
+441,Megan,Moyer,female,True,2.0,1.0,Artist,82.0,95.0,68.0,64.0,84.0,99.0,60.0
+442,Mathew,Burns,male,False,1.0,8.0,Stock Investor,84.0,74.0,74.0,75.0,99.0,99.0,85.0
+443,Tammie,Stanley,female,False,7.0,9.0,Teacher,61.0,70.0,65.0,67.0,82.0,81.0,63.0
+444,James,Glover,male,False,5.0,33.0,Software Engineer,99.0,87.0,98.0,76.0,65.0,94.0,67.0
+445,Michelle,Reeves,male,False,3.0,32.0,Accountant,83.0,69.0,90.0,78.0,39.0,95.0,82.0
+446,Rhonda,Hall,female,True,9.0,4.0,Business Owner,56.0,90.0,95.0,59.0,91.0,77.0,99.0
+447,Matthew,Kidd,male,False,2.0,2.0,Business Owner,65.0,64.0,52.0,56.0,63.0,82.0,83.0
+448,Joseph,Stone,male,False,3.0,20.0,Designer,94.0,80.0,77.0,73.0,78.0,65.0,89.0
+449,Jessica,Mendoza,female,False,1.0,21.0,Software Engineer,90.0,96.0,73.0,89.0,93.0,87.0,96.0
+450,Susan,Brown,female,False,3.0,29.0,Lawyer,94.0,82.0,81.0,86.0,76.0,97.0,86.0
+451,Lori,Ryan,female,False,3.0,13.0,Data Science,89.0,87.0,74.5,83.0,64.0,85.0,72.0
+452,Ryan,Cruz,male,False,1.0,24.0,Accountant,89.0,67.0,68.0,93.0,98.0,75.0,84.0
+453,Nicholas,Johnson,male,False,7.0,30.0,Doctor,82.5,98.0,87.0,85.0,96.0,77.0,96.0
+454,Joseph,Schmidt,male,False,1.0,25.0,Stock Investor,76.0,94.0,90.0,75.0,92.0,86.0,87.0
+455,Daniel,Brown,male,False,1.0,26.0,Designer,88.0,78.0,84.0,96.0,92.0,99.0,97.0
+456,Harold,Vazquez,male,False,0.5,27.0,Software Engineer,88.0,76.0,80.0,72.0,100.0,69.0,71.0
+457,Lance,Parsons,male,False,0.0,4.0,Real Estate Developer,54.0,88.0,82.0,89.0,72.0,60.0,69.0
+458,Jill,Mathews,female,False,2.0,32.0,Banker,87.0,87.0,76.0,67.0,68.0,89.0,77.0
+459,Crystal,Nguyen,female,False,1.0,1.0,Artist,95.0,73.0,79.0,81.0,82.0,69.0,100.0
+460,Susan,Perez,female,False,2.0,32.0,Designer,72.0,72.0,74.5,81.0,95.0,90.0,99.0
+461,Brenda,Powers,female,False,1.0,4.0,Real Estate Developer,95.0,76.0,70.0,89.0,89.0,87.0,62.0
+462,Samuel,Thompson,male,False,4.0,28.0,Software Engineer,91.0,97.0,86.0,77.0,83.0,79.0,75.5
+463,Taylor,Nelson,female,False,3.0,32.0,Lawyer,79.0,81.0,63.0,79.0,96.0,96.0,89.0
+464,Kimberly,West,female,False,1.0,33.0,Doctor,82.5,71.0,94.0,92.0,92.0,60.0,78.0
+465,Brad,Lee,male,True,2.0,4.0,Business Owner,86.0,90.0,88.0,73.0,50.0,93.0,71.0
+466,Clayton,Green,male,False,1.0,31.0,Software Engineer,88.0,88.0,90.0,67.0,77.0,83.0,64.0
+467,Richard,Anderson,male,False,5.0,17.0,Construction Engineer,83.0,95.0,86.0,80.0,64.0,66.0,97.0
+468,Antonio,Flores,male,False,2.0,23.0,Doctor,84.0,88.5,80.0,97.0,87.0,97.0,91.0
+469,Margaret,Mullins,female,False,0.0,29.0,Software Engineer,85.0,82.0,81.0,85.0,72.0,90.0,71.0
+470,Michael,Ball,male,False,2.0,19.0,Software Engineer,91.0,85.0,96.0,83.0,74.0,87.0,74.0
+471,Allen,Booth,male,True,4.0,26.0,Banker,83.0,71.0,94.0,60.0,63.0,93.0,67.0
+472,Stephanie,Clark,female,False,7.0,7.0,Real Estate Developer,97.0,93.0,99.0,98.0,96.0,79.0,88.0
+473,Sharon,Nelson,female,False,6.5,4.0,Real Estate Developer,63.0,68.0,92.0,73.0,66.0,69.0,87.0
+474,Marco,Clark,male,False,6.0,22.0,Doctor,92.0,98.0,90.0,82.0,86.0,86.0,89.0
+475,Victor,Smith,male,True,6.0,4.0,Business Owner,78.0,78.0,64.0,94.0,79.0,92.0,63.0
+476,Christina,Patterson,female,False,3.0,29.0,Lawyer,78.0,90.0,69.0,100.0,90.0,91.0,90.0
+477,Jerry,Knight,male,False,8.0,21.0,Stock Investor,89.0,60.0,93.0,79.0,72.0,76.0,85.0
+478,Madison,Jacobs,female,False,3.0,5.0,Real Estate Developer,53.0,87.0,100.0,84.0,63.0,62.0,95.0
+479,Douglas,Watson,male,False,5.0,15.0,Software Engineer,63.0,84.0,60.0,85.0,91.0,83.0,79.0
+480,Manuel,Barrett,male,False,3.0,10.0,Data Science,100.0,98.0,70.5,100.0,71.0,92.0,63.0
+481,Janet,Martin,female,True,7.0,2.0,Software Engineer,79.0,87.5,81.0,87.0,67.0,74.0,85.0
+482,Teresa,Flores,female,False,4.0,0.0,Real Estate Developer,93.0,77.0,74.0,62.0,94.0,69.0,72.0
+483,Anthony,Mullins,male,False,5.0,3.0,Artist,97.0,88.0,67.0,72.0,83.0,87.0,62.0
+484,Julie,Zamora,female,False,6.0,1.0,Data Science,76.0,82.0,93.0,98.0,98.0,74.0,61.5
+485,Maria,Nguyen,female,False,3.0,26.0,Accountant,84.0,83.0,80.0,91.0,88.0,61.0,61.0
+486,Selena,Castro,male,True,5.0,2.0,Business Owner,56.0,96.0,65.0,61.0,78.0,77.0,95.0
+487,Whitney,Miller,female,False,7.5,21.0,Data Science,97.0,89.0,94.0,91.0,85.5,70.0,75.0
+488,Brenda,Mooney,female,False,10.0,5.0,Software Engineer,67.0,60.0,97.0,53.0,93.0,72.0,81.0
+489,Angela,Allen,female,False,10.0,5.0,Business Owner,97.0,93.0,64.0,74.0,94.0,74.0,76.0
+490,Erica,Cohen,female,False,5.0,0.0,Business Owner,100.0,67.0,50.0,78.0,73.0,90.0,91.0
+491,Kelly,Sanders,female,False,5.0,10.0,Teacher,83.0,61.0,76.0,75.0,62.0,79.0,94.0
+492,Michael,Clark,male,False,5.0,2.0,Artist,85.0,63.0,83.0,83.0,69.0,94.0,80.0
+493,Tammy,Fields,female,False,5.0,24.0,Banker,100.0,96.0,97.0,64.0,76.0,90.0,61.0
+494,Steven,Pennington,male,False,4.0,46.0,Software Engineer,92.0,98.0,99.0,86.0,100.0,86.0,87.0
+495,Matthew,Chavez,male,False,3.0,31.0,Writer,88.0,98.0,65.0,68.0,99.0,94.0,79.0
+496,Stephen,Gallagher,male,False,1.0,33.0,Lawyer,95.0,89.5,62.0,74.0,64.0,91.0,79.0
+497,Victoria,Anderson,male,False,5.0,26.0,Stock Investor,76.0,81.0,84.0,80.0,80.0,84.0,70.0
+498,Thomas,Schroeder,male,False,2.0,19.0,Accountant,79.0,75.5,72.0,97.0,75.5,78.0,87.0
+499,Mark,Sanchez,male,False,3.0,25.0,Software Engineer,93.0,70.0,75.0,68.0,71.0,85.0,70.0
+500,Katelyn,Moses,female,False,3.0,24.0,Accountant,79.0,96.0,78.0,90.0,94.0,76.0,88.0
+501,Corey,Davis,male,False,1.0,21.0,Stock Investor,98.0,99.0,72.0,100.0,94.0,77.0,84.0
+502,Susan,Klein,female,True,8.0,0.0,Business Owner,93.0,99.0,81.0,67.0,87.0,76.0,60.0
+503,John,Martinez,male,False,4.0,30.0,Banker,91.0,79.0,78.0,95.0,86.0,89.0,100.0
+504,Kendra,Robertson,female,False,4.0,32.0,Software Engineer,86.0,99.0,77.0,61.0,72.0,85.2,70.0
+505,Tamara,Olson,female,False,8.0,15.0,Data Science,81.0,80.0,85.5,93.0,68.0,81.4,90.0
+506,Sara,Frazier,male,False,6.0,15.0,Government Officer,97.0,94.0,94.0,83.0,91.0,77.6,96.0
+507,Morgan,Moore,female,False,3.0,4.0,Game Developer,90.0,95.0,78.0,93.0,92.0,73.8,88.0
+508,Eric,Snyder,male,False,1.0,27.0,Software Engineer,90.0,91.0,62.0,82.0,88.0,70.0,64.0
+509,Paul,Hale,male,False,5.0,33.0,Construction Engineer,82.0,92.0,95.0,61.0,84.0,81.0,82.0
+510,Dale,Martinez,male,False,7.0,25.0,Software Engineer,91.0,94.0,89.0,74.0,60.0,77.0,77.0
+511,Sandra,Prince,female,False,0.0,29.0,Lawyer,75.5,94.0,67.0,74.0,84.0,95.0,65.0
+512,Dawn,Poole,female,False,2.0,13.0,Data Science,60.0,75.0,70.0,96.0,63.0,82.0,80.0
+513,Emily,Jordan,female,False,3.0,49.0,Doctor,85.0,96.0,99.0,94.0,95.0,92.0,95.0
+514,John,Owen,male,False,6.0,38.5,Lawyer,82.0,85.0,72.0,69.0,63.0,99.0,68.0
+515,Andrew,Best,male,True,4.0,28.0,Construction Engineer,83.0,79.0,92.0,69.0,85.0,71.0,95.0
+516,Holly,Burns,female,False,2.0,44.0,Doctor,96.0,83.0,100.0,95.0,85.0,94.0,93.0
+517,Alicia,Rodriguez,female,False,1.0,14.0,Software Engineer,85.0,87.0,78.0,72.0,91.0,88.0,93.0
+518,Erin,Ray,female,False,4.0,1.0,Real Estate Developer,95.0,61.0,84.0,98.0,63.0,66.0,80.0
+519,Todd,Griffith,male,False,6.0,22.0,Software Engineer,97.0,92.0,87.0,61.0,75.0,62.0,94.0
+520,Melinda,Payne,female,False,2.0,11.0,Teacher,95.0,69.0,91.0,97.0,89.0,84.0,66.0
+521,Cynthia,Williams,female,False,3.0,7.0,Data Science,69.0,98.0,77.0,63.0,88.0,64.0,60.0
+522,Jenny,Washington,female,False,9.0,3.0,Business Owner,84.0,55.0,65.0,62.0,56.0,91.0,81.0
+523,Angela,Joyce,female,False,5.0,28.0,Banker,92.0,100.0,100.0,98.0,83.0,75.0,72.0
+524,William,Alvarado,male,True,2.0,0.0,Business Owner,87.0,95.0,78.0,82.0,53.0,59.0,66.0
+525,Michael,Mercer,male,False,5.0,22.0,Banker,97.0,87.0,90.0,70.0,96.0,75.0,93.0
+526,Erin,Miller,female,True,8.0,3.0,Business Owner,92.0,96.0,77.0,74.5,63.0,57.0,90.0
+527,Robert,Heath,male,False,2.0,25.0,Data Science,72.0,91.0,68.0,79.0,98.0,71.0,89.0
+528,Deborah,Rojas,female,False,3.0,1.0,Business Owner,51.5,55.0,96.0,72.0,55.0,50.0,64.0
+529,Diana,Jones,female,False,7.0,37.0,Doctor,97.0,96.0,93.0,94.0,91.0,96.0,87.0
+530,Meredith,Clark,female,False,3.0,28.0,Software Engineer,89.0,77.0,69.0,72.0,92.5,84.0,99.0
+531,Christina,Garrett,female,False,3.0,30.0,Scientist,77.0,76.0,90.0,95.0,94.0,99.0,94.0
+532,Daniel,Jackson,male,False,1.0,19.0,Stock Investor,91.0,89.0,66.0,69.0,100.0,88.0,79.0
+533,Bradley,Robinson,male,True,7.0,22.5,Business Owner,64.0,92.0,70.0,81.0,97.33333333333333,55.0,76.0
+534,Phyllis,Schneider,male,True,4.0,26.0,Data Science,71.0,87.0,63.0,73.0,94.66666666666667,77.0,66.0
+535,Thomas,Clark,male,False,10.0,0.0,Business Owner,56.0,79.0,74.0,66.0,92.0,57.0,61.0
+536,Gregory,Gonzalez,male,False,4.0,5.0,Game Developer,87.0,70.0,98.0,64.0,65.0,78.0,83.0
+537,Michelle,Roth,female,False,3.0,17.0,Software Engineer,99.0,69.0,85.0,91.0,77.0,88.0,75.0
+538,Christopher,Murphy,male,False,2.0,26.0,Lawyer,93.0,88.0,76.0,72.0,92.0,80.0,89.0
+539,Mark,Davis,male,False,2.0,21.0,Data Science,87.0,83.0,74.0,61.0,81.0,72.0,98.0
+540,Lauren,Harrington,female,False,6.0,16.0,Software Engineer,88.0,96.0,90.0,92.0,68.0,97.0,73.0
+541,Michelle,Owens,female,True,8.0,2.0,Business Owner,71.0,52.0,53.0,64.0,89.0,76.0,70.0
+542,Scott,Weaver,male,False,2.0,35.0,Construction Engineer,96.0,90.0,91.0,95.0,99.0,95.0,99.0
+543,Monica,Williams,female,False,0.0,17.0,Accountant,81.0,95.0,99.0,65.0,56.0,79.0,98.0
+544,Kathryn,Hampton,female,False,9.0,3.0,Business Owner,94.0,92.0,63.0,84.0,79.0,66.0,96.0
+545,Christina,Shields,female,False,3.0,47.0,Doctor,94.0,87.0,69.0,90.0,92.0,88.0,100.0
+546,Andrew,Thomas,male,False,0.0,26.0,Lawyer,98.0,87.0,75.0,63.0,85.0,88.0,75.0
+547,Holly,Sexton,female,False,10.0,5.0,Business Owner,100.0,58.0,54.0,97.0,58.0,51.0,80.0
+548,Christopher,Peterson,male,False,3.0,12.0,Designer,66.0,89.0,65.0,99.0,84.0,84.0,86.0
+549,Eric,Murray,male,False,2.0,35.0,Doctor,94.0,99.0,97.0,94.0,85.0,97.0,97.0
+550,Kristina,Watson,female,False,0.0,3.0,Game Developer,83.0,90.0,93.0,89.0,64.0,63.0,82.0
+551,Greg,Martin,male,False,8.0,2.0,Business Owner,92.0,54.0,50.0,88.0,90.0,91.0,90.0
+552,Paul,Shaffer,male,False,10.0,35.0,Software Engineer,93.0,100.0,90.0,94.0,97.0,98.0,98.0
+553,Alexander,Daniel,male,False,1.0,7.0,Government Officer,69.0,85.5,76.5,98.0,98.0,83.0,87.0
+554,Carla,Davis,female,False,4.0,15.0,Software Engineer,94.0,71.0,63.0,73.0,66.0,90.0,91.0
+555,Chelsea,Clark,female,False,1.0,3.0,Stock Investor,100.0,92.0,95.0,90.0,67.0,81.0,66.0
+556,Justin,Douglas,male,False,2.0,35.0,Data Science,96.0,92.0,98.0,100.0,94.0,93.0,86.0
+557,Charles,Reid,male,False,3.0,28.0,Lawyer,76.0,87.0,99.0,69.0,89.0,93.0,85.0
+558,Courtney,Moreno,female,False,9.0,4.0,Business Owner,77.0,62.0,94.0,65.0,77.0,77.0,95.0
+559,Justin,Mitchell,male,False,1.0,4.0,Artist,84.0,67.0,79.0,60.0,69.0,80.0,98.0
+560,Bruce,Woods,male,False,3.0,16.0,Software Engineer,95.0,61.0,68.0,75.0,64.0,70.5,66.0
+561,Christopher,Hines,male,False,1.0,26.0,Accountant,90.0,64.0,94.0,84.0,66.0,61.0,72.0
+562,Theodore,Williams,male,False,3.0,30.0,Data Science,96.0,89.0,73.0,75.0,68.5,89.0,71.0
+563,Jennifer,Valdez,female,True,6.0,2.0,Software Engineer,80.0,81.0,92.0,73.0,71.0,71.0,84.0
+564,Alexandra,Day,female,False,2.0,34.0,Software Engineer,87.0,83.0,91.5,73.0,92.0,91.0,71.0
+565,John,Pacheco,male,False,10.0,0.0,Business Owner,94.0,75.0,91.0,64.0,67.0,93.0,65.0
+566,Sherry,Brown,female,False,10.0,3.0,Artist,87.0,82.0,88.0,100.0,73.0,96.0,75.0
+567,Douglas,Clark,male,False,2.0,30.0,Software Engineer,95.0,97.0,88.0,77.0,96.0,96.0,74.0
+568,Alex,Farmer,male,True,5.0,15.0,Construction Engineer,85.0,96.0,82.0,64.0,82.0,94.0,81.0
+569,Brandon,Gonzales,male,False,8.0,1.0,Software Engineer,67.0,65.0,77.0,72.0,94.0,88.0,77.0
+570,Wayne,Trevino,male,False,3.0,6.0,Government Officer,84.0,100.0,92.0,82.0,85.0,70.0,69.0
+571,Pamela,Horne,female,False,7.0,1.0,Game Developer,83.0,88.0,90.0,100.0,71.0,98.0,96.0
+572,Michael,Schaefer,male,True,9.0,5.0,Business Owner,79.0,78.0,68.0,51.0,81.5,72.0,78.0
+573,Carlos,Ramirez,male,False,1.0,30.0,Banker,75.0,92.0,72.0,88.0,92.0,77.0,84.0
+574,Antonio,Lucero,male,False,3.0,8.0,Government Officer,67.0,76.0,70.0,73.0,81.0,85.0,80.0
+575,Terry,Ashley,male,True,9.0,5.0,Business Owner,67.0,54.0,51.0,72.0,75.0,60.0,78.5
+576,Rita,Cochran,female,False,1.0,5.0,Artist,72.0,91.0,78.0,97.0,86.0,93.0,77.0
+577,Joseph,Gregory,male,False,4.0,4.0,Government Officer,78.0,98.0,76.0,68.0,89.0,91.0,82.0
+578,Alexandra,Robinson,female,False,1.0,47.0,Doctor,85.0,87.0,92.0,96.0,92.0,90.0,88.0
+579,Tina,Sparks,female,False,3.0,16.0,Stock Investor,100.0,70.0,69.0,61.0,100.0,65.0,81.0
+580,Christopher,Buchanan,male,True,5.0,3.0,Business Owner,96.5,59.0,89.0,68.0,79.0,83.0,68.0
+581,Christina,Guerrero,female,False,3.5,32.0,Scientist,93.0,75.0,83.0,99.0,100.0,91.0,74.0
+582,Jessica,Hutchinson,female,False,2.0,31.0,Banker,89.0,91.0,85.0,69.0,76.0,92.0,94.0
+583,Tyler,Carrillo,male,False,3.0,6.0,Real Estate Developer,59.0,88.0,74.0,92.0,72.0,97.0,64.0
+584,Lindsay,Brady,female,False,3.0,16.0,Data Science,99.0,70.0,74.0,65.0,99.0,74.0,62.0
+585,Gary,Rivera,male,False,6.0,34.0,Lawyer,89.0,89.0,85.0,74.0,89.5,87.0,82.0
+586,Luke,Moore,male,False,3.0,26.0,Software Engineer,86.0,63.0,88.0,78.0,80.0,67.0,97.0
+587,Tanya,Green,female,False,6.0,21.0,Banker,79.0,65.0,91.0,65.0,61.0,88.0,95.0
+588,Bryan,Lee,male,False,3.0,46.0,Doctor,96.0,89.0,91.0,90.0,90.0,91.0,99.0
+589,Melanie,Bridges,female,False,6.0,48.0,Doctor,95.0,90.0,85.0,90.0,96.0,89.0,96.0
+590,Eric,Bowers,male,True,1.0,46.0,Doctor,96.0,85.0,90.0,95.0,100.0,96.0,88.0
+591,Meredith,Reed,female,True,3.0,28.0,Data Science,88.0,80.0,87.0,97.0,85.0,94.0,60.0
+592,David,Brown,male,True,4.0,2.0,Data Science,80.0,62.0,84.0,95.0,76.0,85.0,87.0
+593,William,Johns,male,True,0.0,32.0,Stock Investor,86.0,78.5,73.0,85.0,67.0,91.0,98.0
+594,Eric,Patton,male,True,10.0,5.0,Business Owner,51.5,95.0,99.0,61.0,62.0,77.0,99.0
+595,Wendy,Warner,female,False,4.0,31.0,Lawyer,80.0,93.0,93.0,94.0,81.0,81.0,78.0
+596,Timothy,Powell,male,False,4.0,1.0,Artist,79.0,97.0,100.0,94.0,65.0,62.0,76.0
+597,Victoria,Thompson,female,True,9.0,4.0,Business Owner,51.5,63.0,91.0,67.0,74.0,71.0,88.0
+598,Jeremy,Brown,male,False,2.0,8.0,Real Estate Developer,58.0,84.0,95.0,66.0,99.0,91.0,70.0
+599,Barbara,Schneider,female,False,3.0,23.0,Accountant,86.0,73.0,83.0,93.0,46.0,86.5,70.0
+600,Lindsay,Morales,female,False,1.0,25.5,Doctor,96.0,80.5,97.0,84.0,89.0,82.0,75.0
+601,Gary,Patel,male,False,1.0,28.0,Lawyer,91.0,88.0,98.0,89.0,75.0,91.0,92.0
+602,Michelle,Ortiz,female,False,1.0,7.0,Data Science,85.0,62.0,77.0,62.0,80.0,88.0,83.0
+603,Susan,Lynch,female,False,0.0,5.0,Artist,87.0,91.0,93.0,92.0,97.0,95.0,99.0
+604,Tammy,Hernandez,female,False,2.0,4.0,Data Science,60.0,91.0,85.0,67.0,98.0,61.0,64.0
+605,Jennifer,Guerra,female,False,2.0,26.0,Data Science,76.0,85.0,67.0,60.0,100.0,63.0,64.0
+606,Kelly,Schwartz,female,False,4.0,33.0,Lawyer,84.0,89.0,74.0,79.0,86.0,93.0,95.0
+607,Brittany,Orozco,female,False,4.0,34.0,Lawyer,87.0,94.0,74.0,84.0,77.0,82.0,85.0
+608,Samantha,Alvarado,female,True,4.0,16.0,Accountant,82.0,79.0,64.0,75.0,93.0,82.0,60.0
+609,Christopher,Anderson,male,False,4.0,3.0,Business Owner,64.0,61.0,73.0,70.0,87.0,75.0,100.0
+610,William,Smith,male,False,3.0,25.0,Lawyer,77.0,80.0,88.0,84.0,84.0,92.0,82.0
+611,Courtney,Patterson,female,False,0.0,4.0,Stock Investor,86.0,82.0,90.0,69.0,66.0,93.0,94.0
+612,Kevin,Hess,male,False,0.0,4.0,Real Estate Developer,81.0,84.0,76.0,88.0,84.0,89.0,82.5
+613,Melissa,Higgins,female,False,3.0,21.0,Software Engineer,91.0,90.0,92.0,77.5,67.0,86.0,71.0
+614,Elizabeth,Chavez,female,False,7.0,4.0,Business Owner,72.0,99.0,61.0,67.0,95.0,98.0,89.0
+615,Mary,Taylor,female,False,3.0,24.0,Writer,80.0,94.0,80.0,96.0,72.0,99.0,90.5
+616,Joshua,Parker,male,False,2.0,16.0,Data Science,90.0,89.0,98.0,70.0,79.0,60.0,92.0
+617,Joshua,Kelly,male,False,10.0,2.0,Business Owner,72.0,51.0,52.0,98.0,50.0,90.0,63.0
+618,Travis,Ross,male,False,3.0,35.0,Software Engineer,93.0,85.0,89.0,93.0,90.0,91.0,88.0
+619,Kenneth,Buchanan,male,False,2.0,24.0,Doctor,95.0,85.0,90.0,94.0,91.0,84.0,85.0
+620,Ryan,Clarke,male,False,2.0,12.5,Doctor,86.0,93.0,89.0,90.0,100.0,86.0,93.0
+621,Gina,Solomon,female,False,6.0,1.0,Business Owner,89.0,55.0,89.0,67.0,55.0,64.0,70.0
+622,David,Madden,male,False,5.0,26.0,Data Science,90.0,75.0,67.0,85.0,64.0,95.0,96.0
+623,William,Brennan,male,False,5.0,5.0,Data Science,79.0,95.0,81.0,67.0,66.0,71.0,66.0
+624,Judy,Mckenzie,male,True,5.0,17.0,Teacher,81.0,88.0,98.0,66.0,71.5,95.0,90.0
+625,Logan,Lindsey,male,False,3.0,4.0,Artist,83.0,78.0,68.0,72.0,77.0,89.0,70.0
+626,Kyle,Williams,male,False,6.0,27.0,Lawyer,85.0,92.0,62.0,95.0,65.0,89.0,95.0
+627,Mark,Padilla,male,False,6.0,0.0,Artist,66.0,78.0,86.0,87.0,64.0,65.0,64.0
+628,Eugene,Clark,male,False,6.0,16.0,Accountant,93.0,80.0,60.0,62.0,43.0,68.0,67.0
+629,Sean,Wagner,male,False,6.0,14.0,Data Science,65.0,89.0,79.0,95.0,71.0,61.0,62.0
+630,Christine,Larson,female,True,2.0,5.0,Real Estate Developer,52.0,66.0,98.0,83.0,92.0,82.0,91.0
+631,Melinda,Freeman,female,False,3.0,31.0,Banker,90.0,80.0,84.0,70.0,65.0,89.0,89.5
+632,Elizabeth,Smith,female,False,2.0,18.0,Artist,83.0,89.0,99.0,100.0,73.0,86.0,88.0
+633,Walter,King,male,False,1.0,5.0,Artist,62.0,89.0,72.0,68.0,85.0,80.0,75.0
+634,Lisa,Bean,female,False,1.0,11.0,Writer,98.0,72.0,99.0,84.0,60.0,95.0,93.0
+635,Douglas,Hayes,male,False,8.0,12.0,Data Science,76.0,75.0,98.5,67.0,76.0,82.0,79.0
+636,Heather,Jefferson,female,False,0.0,5.0,Game Developer,97.0,62.0,98.0,70.0,67.0,71.0,70.0
+637,Melinda,Byrd,female,True,6.0,1.0,Business Owner,63.0,60.0,95.0,99.0,87.0,58.0,66.0
+638,Alexander,Burnett,male,False,5.0,2.0,Artist,98.0,99.0,64.0,88.0,72.0,87.0,99.0
+639,Maria,Campos,female,True,10.0,16.0,Business Owner,78.0,84.0,84.0,82.5,88.0,67.0,92.0
+640,Lindsey,Anthony,female,False,2.0,30.0,Stock Investor,85.0,77.0,89.0,77.0,84.0,71.0,71.0
+641,Darryl,Schultz,male,False,6.0,0.0,Business Owner,59.0,100.0,84.0,93.0,70.0,56.0,74.0
+642,Bethany,French,female,False,2.0,6.0,Data Science,99.0,77.0,88.0,60.0,93.0,61.0,96.0
+643,Tyler,Scott,male,False,6.0,16.0,Accountant,76.0,62.0,86.0,80.0,47.0,85.0,71.0
+644,Patricia,Hall,female,False,7.0,26.0,Lawyer,80.0,90.0,85.0,89.0,85.0,80.0,85.5
+645,Ryan,Williams,male,False,7.0,0.0,Business Owner,82.0,74.0,92.0,50.0,80.0,98.0,100.0
+646,Levi,Mason,male,False,1.0,18.0,Software Engineer,89.0,64.0,72.0,61.0,75.0,68.0,83.0
+647,Michael,Vang,male,False,4.0,20.0,Software Engineer,89.0,79.0,75.0,80.0,97.0,94.0,68.0
+648,April,Humphrey,female,False,4.0,23.0,Software Engineer,86.0,89.0,94.0,95.0,60.0,90.0,90.0
+649,Steven,Hancock,male,True,4.0,26.5,Business Owner,65.0,76.0,92.0,86.0,93.0,61.0,97.0
+650,Chelsea,Olson,female,False,4.0,30.0,Banker,77.0,95.0,80.0,84.0,60.0,90.0,89.0
+651,Emily,Huang,female,False,4.0,34.0,Banker,88.0,85.0,68.0,85.5,64.0,99.0,66.0
+652,Rachel,Jones,female,False,1.0,26.0,Accountant,98.0,77.0,94.0,87.0,44.0,85.0,61.0
+653,Philip,Walker,male,False,5.0,27.0,Lawyer,84.0,86.0,90.0,85.0,72.0,99.0,85.0
+654,Laura,Rivera,female,False,1.0,18.0,Software Engineer,91.0,85.0,66.0,83.0,70.0,71.0,80.0
+655,Pamela,Henry,female,False,4.0,39.0,Doctor,97.0,95.0,94.0,90.0,86.0,85.0,95.0
+656,Nicole,Davidson,female,False,7.0,29.0,Banker,77.0,88.0,63.0,87.0,71.0,93.0,84.0
+657,Jeffery,Parker,male,False,5.0,27.0,Doctor,100.0,84.0,93.0,93.0,97.0,70.0,95.0
+658,Christopher,Banks,male,True,3.0,17.0,Software Engineer,93.0,70.0,86.0,99.0,63.0,83.0,60.0
+659,Tara,Griffin,female,True,5.0,31.0,Banker,93.0,99.0,79.0,78.0,64.0,87.0,76.0
+660,Lisa,Lloyd,female,True,4.0,13.0,Banker,94.0,89.0,74.0,75.0,73.0,78.0,61.0
+661,Elizabeth,Maldonado,female,False,4.0,12.0,Banker,88.0,86.0,79.0,93.0,68.0,92.0,99.0
+662,Samuel,Anderson,male,True,10.0,0.0,Business Owner,93.0,95.0,94.0,70.0,83.0,86.0,94.0
+663,Xavier,Johnson,male,False,2.0,21.0,Software Engineer,83.0,75.0,84.0,68.0,95.0,80.0,88.0
+664,Lauren,Cordova,female,True,3.0,28.0,Lawyer,96.0,93.0,100.0,96.0,97.0,81.0,72.0
+665,Amanda,Hawkins,female,True,8.0,35.0,Accountant,87.0,88.0,93.0,82.5,96.0,85.0,94.0
+666,Donald,Coleman,male,False,9.0,24.0,Lawyer,95.0,82.0,84.0,69.0,63.0,85.0,87.5
+667,Phillip,Bennett,male,False,1.0,28.0,Accountant,87.0,88.5,74.0,84.0,66.0,83.0,81.0
+668,John,George,male,False,9.0,0.0,Business Owner,51.5,95.0,64.0,95.0,66.0,67.0,74.0
+669,Katherine,Moore,male,True,5.5,0.0,Business Owner,51.5,82.5,88.0,79.0,71.0,86.0,89.0
+670,Jose,Dominguez,male,False,2.0,3.0,Real Estate Developer,64.0,70.0,98.0,82.0,100.0,72.0,78.0
+671,Lauren,Morrow,female,False,3.0,16.0,Data Science,72.0,79.0,95.0,83.0,75.0,70.0,88.0
+672,Katie,Davenport,female,False,2.0,26.0,Lawyer,77.0,96.0,86.0,84.0,90.0,85.0,91.0
+673,Michelle,Martinez,female,True,10.0,4.0,Business Owner,51.5,86.0,53.0,63.0,50.0,87.0,77.0
+674,Jeremiah,Stanley,male,False,2.0,24.0,Construction Engineer,100.0,89.0,90.0,96.0,72.0,90.0,86.0
+675,Isaac,Tucker,male,False,5.0,22.0,Software Engineer,89.0,93.0,95.0,88.0,72.0,76.0,71.0
+676,Hannah,Garcia,female,True,2.0,14.0,Software Engineer,97.0,74.0,76.0,72.0,76.5,69.0,90.0
+677,Thomas,Nelson,male,False,2.0,21.0,Data Science,100.0,77.0,74.0,61.0,81.0,96.0,96.0
+678,William,Kennedy,male,False,4.0,29.0,Software Engineer,81.0,88.0,85.0,89.0,81.0,91.0,98.0
+679,Jennifer,Williams,female,False,6.0,3.0,Business Owner,100.0,91.0,53.0,78.0,55.0,91.0,74.0
+680,Jeffrey,Price,male,False,2.0,4.0,Designer,80.0,65.0,96.0,73.0,84.0,92.0,73.0
+681,Zachary,Burns,male,False,5.0,19.0,Accountant,79.0,64.5,83.0,84.0,78.0,72.0,79.0
+682,Curtis,Duffy,male,False,3.0,33.0,Software Engineer,96.0,64.0,100.0,87.0,88.0,60.0,62.0
+683,Allison,Alvarado,female,False,1.0,24.0,Accountant,95.0,81.0,91.0,62.0,36.0,79.0,69.0
+684,Jeffery,Kelley,male,False,4.0,29.0,Data Science,86.0,68.0,65.0,64.0,95.0,82.0,87.0
+685,Kenneth,Clark,male,False,1.0,27.0,Lawyer,86.0,97.0,72.0,90.0,93.5,99.0,76.0
+686,Hayley,Case,female,False,2.0,20.0,Data Science,87.0,68.0,66.0,83.0,92.0,81.0,80.0
+687,Vanessa,Martinez,female,False,1.0,35.0,Accountant,94.0,87.0,100.0,90.0,86.0,86.0,90.0
+688,Tara,Thomas,female,False,0.0,29.0,Doctor,88.0,71.0,87.0,77.0,100.0,78.0,78.0
+689,Aaron,Williamson,male,False,2.0,0.0,Artist,88.0,69.0,77.5,64.0,90.0,78.0,80.0
+690,Phillip,Nelson,male,False,3.0,10.0,Data Science,76.0,61.0,68.0,88.0,86.0,87.0,66.0
+691,Michael,Hinton,male,False,1.0,29.0,Construction Engineer,84.0,66.0,99.0,80.0,77.5,88.0,89.0
+692,Alex,Shelton,male,False,5.5,17.0,Software Engineer,96.0,77.0,91.0,85.0,69.0,91.0,91.0
+693,Ross,Esparza,male,True,10.0,1.0,Business Owner,57.0,75.0,64.0,85.0,53.0,95.0,81.0
+694,Lisa,Murphy,female,False,1.0,14.0,Teacher,93.0,79.0,82.0,67.0,66.0,90.0,65.0
+695,Richard,Gibson,male,False,1.0,24.0,Data Science,88.0,84.0,61.0,61.0,79.0,62.0,99.0
+696,Jackson,Olson,male,False,2.0,35.0,Construction Engineer,89.0,99.0,86.0,97.0,98.0,97.0,93.0
+697,Michael,Waters,male,False,3.0,19.0,Construction Engineer,80.0,88.0,94.0,94.0,100.0,99.0,99.0
+698,Daniel,Mcneil,male,False,6.0,23.0,Banker,94.0,92.0,61.0,87.0,61.0,94.0,69.0
+699,James,Mcgee,male,False,9.0,14.0,Construction Engineer,99.0,74.0,98.0,69.0,69.0,64.0,96.0
+700,Dennis,Park,male,False,2.0,21.0,Banker,81.0,72.0,87.0,62.0,69.0,93.0,72.0
+701,Gregory,Jones,male,False,6.0,18.0,Data Science,91.0,61.0,95.0,82.0,77.0,87.0,95.0
+702,Barbara,Petersen,female,False,2.0,16.0,Writer,71.0,100.0,99.0,95.0,91.0,96.0,96.0
+703,Andrea,Baker,female,False,4.0,2.0,Data Science,61.0,66.0,78.0,79.0,79.0,96.0,81.0
+704,Robert,Holmes,male,False,5.0,16.0,Software Engineer,87.0,89.0,60.0,66.0,79.0,81.0,65.0
+705,Autumn,Jones,female,False,0.0,29.0,Software Engineer,93.0,69.0,79.0,78.0,77.0,73.0,77.0
+706,Richard,Davis,male,False,1.0,20.0,Accountant,92.0,88.0,89.0,98.0,96.0,85.0,96.0
+707,Anthony,Armstrong,male,False,2.0,11.0,Banker,87.5,87.0,99.0,65.0,98.0,79.0,93.0
+708,Julian,Ortiz,male,False,3.0,4.0,Artist,83.0,75.0,77.0,61.0,93.0,61.0,75.0
+709,Melinda,Sanchez,male,False,0.0,14.5,Teacher,78.0,74.5,79.0,96.0,76.0,71.0,87.5
+710,James,Carter,male,True,10.0,25.0,Banker,82.0,74.0,73.5,74.0,86.0,81.0,100.0
+711,Alejandra,Johns,female,False,8.5,31.0,Accountant,94.0,91.0,68.0,81.5,36.0,72.0,63.0
+712,Susan,Long,female,False,7.0,30.0,Doctor,93.0,73.0,97.0,89.0,88.0,63.0,70.0
+713,Sharon,Allen,female,False,8.5,17.0,Teacher,80.0,95.0,98.0,95.0,96.0,97.0,85.0
+714,Leah,Brown,female,False,10.0,0.0,Business Owner,55.0,99.0,71.0,94.0,69.0,87.0,84.0
+715,Maria,Barker,female,True,2.0,10.0,Government Officer,94.0,71.0,83.0,76.0,72.0,95.0,94.0
+716,Kelly,Church,female,False,2.0,22.0,Writer,72.0,72.0,85.0,90.0,75.0,94.0,65.0
+717,Michael,Walsh,male,False,3.0,16.0,Software Engineer,98.0,89.0,75.0,68.0,87.0,69.0,96.0
+718,Alyssa,Gallagher,female,False,2.0,11.0,Data Science,71.0,98.0,66.0,65.0,78.0,81.0,82.0
+719,Kelly,Morris,female,False,3.0,35.0,Software Engineer,99.0,95.0,89.0,90.0,95.0,98.0,99.0
+720,Ryan,Brown,male,False,1.0,25.0,Stock Investor,97.0,67.0,86.0,95.0,65.0,91.0,76.0
+721,Maria,Hall,female,False,9.0,5.0,Business Owner,85.0,64.0,92.0,93.0,89.0,61.0,67.0
+722,Mark,Brown,male,False,2.0,35.0,Data Science,87.0,88.0,98.0,90.0,93.0,95.0,98.0
+723,William,Kerr,male,False,4.0,15.0,Banker,89.0,63.0,73.0,83.0,74.0,91.0,83.0
+724,Jake,Gonzalez,male,False,4.0,21.0,Banker,76.0,87.0,63.0,92.0,93.0,87.0,85.33333333333333
+725,Theresa,Gray,female,False,2.0,3.0,Designer,100.0,68.0,80.0,75.0,85.0,82.0,87.66666666666667
+726,Ashley,Ayers,female,False,1.0,1.0,Real Estate Developer,77.0,99.0,99.0,76.0,70.0,83.0,90.0
+727,Ann,Mccann,female,False,1.0,32.0,Software Engineer,85.0,86.0,81.0,81.0,92.0,84.0,93.0
+728,Curtis,Bennett,male,False,6.0,25.0,Lawyer,70.0,84.5,63.0,86.0,97.0,88.0,79.0
+729,Debra,Gutierrez,female,False,9.0,26.0,Software Engineer,76.0,83.0,90.0,68.0,96.0,94.0,87.0
+730,Linda,West,female,True,7.0,34.0,Lawyer,75.0,82.0,89.0,65.0,85.0,89.0,81.0
+731,Justin,Hughes,male,False,2.0,25.0,Stock Investor,97.0,65.0,96.0,87.0,87.0,95.0,100.0
+732,Jose,Jackson,male,True,10.0,3.0,Business Owner,72.0,81.0,61.0,73.0,96.0,72.0,86.0
+733,Larry,Smith,male,True,5.5,12.0,Stock Investor,84.0,69.0,68.0,92.0,86.0,67.0,73.0
+734,Austin,Dunn,male,False,1.0,25.0,Data Science,84.0,94.0,65.0,74.0,92.0,81.0,79.0
+735,Michael,Heath,male,False,6.0,50.0,Doctor,94.0,87.0,99.0,99.0,86.0,86.0,85.0
+736,Beth,Acosta,female,False,7.0,15.0,Designer,80.0,91.0,89.0,87.0,87.0,94.0,100.0
+737,Tracie,Weeks,male,False,0.0,34.0,Software Engineer,87.0,98.0,79.0,87.0,92.0,80.0,93.0
+738,Brandi,Ray,female,False,6.0,27.0,Stock Investor,93.0,94.0,87.0,92.0,99.0,93.0,88.0
+739,Carla,Brandt,female,False,1.0,5.0,Game Developer,87.0,69.0,96.0,61.0,72.0,78.0,99.0
+740,Thomas,Cruz,male,False,10.0,0.0,Business Owner,64.0,51.0,70.0,94.0,86.0,76.0,80.0
+741,Nicholas,Martin,male,False,5.0,15.0,Software Engineer,96.0,73.0,91.0,71.0,72.0,74.0,76.0
+742,Breanna,Lee,female,False,2.0,31.0,Scientist,97.0,62.0,83.0,80.0,96.0,94.0,67.0
+743,Angie,White,female,False,6.0,0.0,Artist,62.0,79.0,75.0,65.0,71.0,75.0,93.0
+744,William,Lester,male,True,1.0,5.0,Software Engineer,97.0,89.5,96.0,94.0,59.0,83.0,95.5
+745,Joshua,Miller,male,False,3.0,35.0,Software Engineer,85.0,100.0,90.0,93.0,94.0,97.0,98.0
+746,Thomas,Stone,male,False,0.0,27.0,Data Science,68.0,95.0,66.0,65.0,89.0,84.0,100.0
+747,Sarah,King,female,True,7.0,1.0,Business Owner,51.5,87.0,99.0,91.0,88.0,63.0,61.0
+748,Jeffery,Carlson,male,False,8.5,17.5,Business Owner,86.0,79.0,86.0,73.0,87.5,84.0,79.0
+749,Ashley,Gutierrez,female,False,10.0,34.0,Software Engineer,97.0,94.0,73.0,98.0,87.0,97.0,98.0
+750,Adam,Herring,male,True,5.5,18.0,Software Engineer,93.0,67.0,65.0,61.0,61.0,96.0,65.0
+751,David,Ramirez,male,False,1.0,14.0,Software Engineer,85.0,93.0,75.0,72.0,84.0,63.0,63.0
+752,Angela,Brown,female,False,1.0,6.0,Designer,88.0,88.0,98.0,92.0,71.0,66.0,90.0
+753,Eric,Jones,male,False,5.0,2.0,Artist,100.0,67.0,98.0,71.0,92.0,79.0,99.0
+754,Angel,Garner,male,False,2.0,19.0,Software Engineer,93.0,74.0,88.0,84.0,77.0,89.0,96.0
+755,Lisa,Cowan,female,False,1.0,1.0,Artist,70.0,63.0,73.0,97.0,63.0,61.0,90.0
+756,Nicole,Perry,female,False,2.0,13.0,Banker,82.0,67.0,94.0,88.0,86.0,89.0,98.0
+757,Annette,Wells,female,True,2.0,3.0,Business Owner,51.5,76.0,94.0,88.5,79.0,84.0,96.0
+758,Ian,Scott,male,False,2.0,21.0,Banker,94.0,74.0,74.0,89.0,67.0,93.0,96.0
+759,Kari,Hernandez,female,True,2.0,29.0,Designer,67.0,69.0,75.0,94.0,98.0,80.0,74.0
+760,Mary,Haynes,male,False,0.0,11.0,Government Officer,89.0,75.5,64.0,81.0,66.0,82.0,78.5
+761,Raymond,Smith,male,False,3.0,23.0,Doctor,82.0,82.0,100.0,93.0,91.0,61.0,83.0
+762,Christopher,Ayala,male,False,2.0,30.0,Software Engineer,96.0,79.0,92.0,92.0,92.0,71.0,87.0
+763,Jacqueline,Frazier,male,False,1.0,13.0,Accountant,94.0,84.0,84.0,89.0,52.0,97.0,76.0
+764,Jesse,Kelly,male,False,4.0,19.0,Construction Engineer,84.0,91.0,83.0,99.0,86.0,75.0,67.0
+765,Teresa,Lee,female,False,5.0,33.0,Software Engineer,87.0,98.0,97.0,70.0,80.0,67.0,82.0
+766,Michael,Aguirre,male,False,2.0,21.0,Software Engineer,90.0,93.0,66.0,77.0,72.0,82.0,82.0
+767,April,Delgado,female,False,7.0,31.0,Scientist,86.0,81.0,91.0,83.0,68.0,83.0,80.0
+768,Troy,Prince,male,False,6.0,3.0,Business Owner,51.5,72.0,95.0,65.0,64.0,55.0,79.0
+769,Martha,Summers,female,True,7.0,3.0,Business Owner,51.5,59.0,99.0,59.0,75.0,54.0,70.0
+770,William,Dean,male,True,0.0,30.0,Data Science,90.0,83.0,72.0,77.0,99.0,84.0,67.0
+771,Cheryl,Gutierrez,female,True,5.0,1.0,Business Owner,51.5,51.0,93.0,100.0,76.0,60.0,99.0
+772,Diane,Spears,female,False,0.0,8.0,Data Science,78.0,81.0,84.0,91.0,79.0,79.0,75.0
+773,Brian,David,male,False,2.0,29.0,Software Engineer,87.0,68.0,75.0,80.5,91.0,72.0,78.0
+774,Heather,Brooks,female,False,2.0,18.0,Accountant,79.0,81.0,68.0,70.0,60.0,65.0,71.0
+775,Pamela,Rodgers,female,False,6.0,4.0,Game Developer,100.0,100.0,94.0,83.0,62.0,92.0,71.0
+776,Betty,Nash,female,False,1.0,10.0,Data Science,71.0,72.0,65.0,65.0,65.0,67.0,97.0
+777,Heather,Donaldson,female,False,2.0,32.0,Banker,77.0,64.0,69.0,60.0,92.0,70.0,74.0
+778,Ebony,Shepherd,female,False,1.0,32.0,Lawyer,83.0,84.0,74.5,96.0,79.0,73.0,81.0
+779,Sean,Thomas,male,False,2.0,16.0,Software Engineer,96.0,79.0,80.0,71.0,67.0,76.0,63.0
+780,Todd,Howard,male,False,6.0,35.0,Data Science,91.0,96.0,100.0,95.0,100.0,94.0,95.0
+781,Julia,Richmond,female,False,8.0,2.0,Business Owner,71.0,69.0,95.0,83.0,90.0,93.0,89.0
+782,Mary,Mccormick,female,False,3.0,27.0,Data Science,84.0,80.0,75.0,63.0,71.0,86.0,63.0
+783,Jimmy,Warren,male,False,3.0,28.0,Software Engineer,91.0,61.0,61.0,85.0,64.0,76.0,88.0
+784,Henry,Spencer,male,False,2.0,2.0,Real Estate Developer,59.0,65.0,72.0,60.0,94.0,63.0,75.0
+785,Peter,Yates,male,False,3.0,42.0,Doctor,89.0,90.0,91.0,95.0,87.0,92.0,96.0
+786,Robert,Campbell,male,False,7.0,31.0,Banker,81.0,92.0,68.0,96.0,69.0,78.0,89.0
+787,Matthew,Conway,male,False,3.0,15.0,Accountant,77.0,84.0,86.0,97.0,90.0,83.0,92.0
+788,Tyler,Calderon,male,False,7.0,1.0,Business Owner,72.0,58.0,73.0,57.0,67.0,88.0,70.0
+789,Brittney,Moon,female,False,5.0,10.0,Teacher,91.0,79.0,78.0,93.0,76.0,76.0,90.0
+790,Tracy,White,female,False,5.0,25.0,Software Engineer,88.0,100.0,94.0,91.0,85.0,91.0,92.5
+791,Gregory,Welch,male,False,8.0,40.0,Doctor,94.0,88.0,99.0,92.0,98.0,85.0,95.0
+792,Caroline,Cooper,female,False,5.0,8.0,Real Estate Developer,91.0,72.0,98.0,65.0,61.0,87.0,89.0
+793,Kelly,Rivera,female,False,2.0,22.0,Data Science,88.0,86.0,82.0,89.0,81.0,61.0,83.0
+794,Stacey,Wilson,female,False,3.0,21.0,Data Science,67.0,86.5,62.0,80.0,61.0,61.0,82.0
+795,Craig,Graham,male,False,7.0,31.0,Lawyer,95.0,87.0,96.0,97.0,83.0,93.0,88.0
+796,Earl,Santana,male,False,1.0,10.0,Government Officer,96.0,91.0,78.0,94.0,81.0,88.0,86.0
+797,Lisa,Mitchell,female,False,3.0,35.0,Banker,87.0,99.0,99.0,100.0,98.0,96.0,94.0
+798,Michael,Williams,male,False,3.0,14.0,Banker,85.0,88.0,85.0,92.0,96.0,81.0,95.0
+799,Jerry,Jones,male,False,2.0,7.0,Government Officer,88.0,85.0,100.0,68.0,65.0,97.0,94.0
+800,Matthew,Miles,male,False,5.0,10.5,Business Owner,94.0,68.0,72.0,99.0,83.0,53.0,83.0
+801,Mary,Cox,female,False,4.0,14.0,Teacher,67.0,100.0,77.0,85.0,73.0,95.0,77.5
+802,Jessica,Young,female,False,1.0,29.0,Software Engineer,92.0,63.0,99.0,77.0,82.0,88.0,72.0
+803,Tiffany,Small,female,True,3.0,20.0,Accountant,76.0,75.0,60.0,77.0,71.0,70.0,88.0
+804,Mary,Wyatt,female,False,3.0,24.0,Software Engineer,86.0,75.0,96.0,62.0,81.0,91.0,84.0
+805,Maria,Mercer,male,False,3.0,27.0,Software Engineer,94.0,94.0,86.0,62.0,73.0,90.0,75.5
+806,Erin,Moore,female,False,3.0,31.0,Software Engineer,100.0,85.0,62.0,62.0,89.0,65.0,67.0
+807,Kendra,Dalton,female,False,4.0,27.0,Lawyer,74.0,91.5,71.0,93.0,65.0,98.0,61.0
+808,Anthony,Gomez,male,False,2.0,23.0,Data Science,70.0,98.0,70.0,73.0,63.0,62.0,88.0
+809,Molly,Jackson,female,False,10.0,0.0,Business Owner,66.0,97.0,72.0,98.0,86.0,86.0,63.0
+810,Brianna,Gutierrez,female,False,2.0,35.0,Scientist,99.0,96.0,100.0,95.0,90.0,74.0,88.0
+811,John,Henderson,male,False,1.0,33.0,Data Science,97.0,76.0,99.0,85.0,98.0,62.0,97.0
+812,Steven,Martin,male,False,5.0,11.0,Banker,81.0,71.0,76.0,95.0,99.0,85.0,71.0
+813,Tina,Bowers,female,False,9.0,10.0,Banker,95.0,88.0,62.0,85.0,82.0,94.0,73.0
+814,Luis,Jones,male,True,6.0,3.0,Business Owner,72.5,69.0,53.0,75.0,86.0,95.0,61.0
+815,Jeffrey,Thomas,male,False,3.0,5.0,Real Estate Developer,51.5,62.0,97.0,90.0,93.0,75.0,80.0
+816,Jeffrey,Cox,male,False,5.0,34.0,Software Engineer,98.0,84.0,84.0,87.5,84.0,61.0,99.0
+817,Jennifer,Bautista,female,False,7.0,15.0,Accountant,88.0,67.0,71.0,85.0,68.0,88.0,67.0
+818,Judy,Pugh,male,False,1.0,20.0,Software Engineer,87.0,99.0,92.0,85.0,62.0,87.0,67.0
+819,Henry,Craig,male,False,1.0,3.0,Government Officer,73.0,74.0,94.0,76.0,97.0,86.0,85.0
+820,Steven,Alvarez,male,True,2.0,15.0,Business Owner,51.5,71.0,60.0,50.0,85.0,69.0,62.0
+821,Rebecca,Mckay,male,False,1.0,27.0,Banker,88.0,82.0,90.0,94.0,99.0,78.0,65.0
+822,James,Reynolds,male,False,0.0,29.0,Software Engineer,95.0,62.0,68.0,64.0,71.0,87.0,60.0
+823,Heather,Bentley,female,False,1.0,2.0,Artist,73.0,71.0,60.0,70.0,78.0,77.5,78.0
+824,Alexis,Hall,female,False,5.0,9.0,Designer,70.0,88.0,100.0,91.0,98.0,68.0,81.0
+825,Ryan,Soto,male,False,7.0,14.0,Construction Engineer,84.0,100.0,99.0,94.0,84.0,86.0,63.0
+826,Brent,Clements,male,False,8.0,25.0,Doctor,88.0,60.0,87.0,90.0,87.0,86.0,62.0
+827,Thomas,Hernandez,male,False,1.0,9.0,Data Science,66.0,65.0,82.0,96.0,87.0,87.0,63.0
+828,Kevin,Mack,male,True,9.0,2.0,Business Owner,51.5,54.0,93.0,57.0,99.0,89.33333333333333,73.0
+829,Patrick,Kirk,male,False,5.0,31.0,Lawyer,71.0,65.5,96.0,73.0,74.0,91.66666666666667,79.0
+830,Christopher,Jenkins,male,False,5.0,3.0,Designer,76.0,77.0,99.0,87.0,95.0,94.0,85.0
+831,Cassandra,Hodges,female,False,5.0,12.0,Designer,75.0,95.0,66.0,70.0,75.0,99.0,84.0
+832,Christian,Powers,male,False,5.0,5.0,Business Owner,74.0,54.0,70.0,58.0,50.0,95.0,92.0
+833,Brittany,Collier,female,False,10.0,11.0,Government Officer,73.0,97.0,87.0,93.0,78.0,99.0,90.0
+834,James,Bridges,male,False,2.0,4.0,Game Developer,96.0,63.0,85.0,77.0,82.0,65.0,88.0
+835,Alexander,Fowler,male,False,2.0,25.0,Data Science,82.0,84.0,93.0,70.0,99.0,66.0,80.0
+836,Andrew,Wong,male,False,1.0,33.0,Data Science,81.0,91.0,71.0,79.0,98.0,69.0,75.0
+837,Bobby,Valdez,male,True,1.0,24.0,Data Science,97.0,80.0,67.0,71.0,75.0,96.0,100.0
+838,Mary,Bird,female,False,3.0,0.0,Artist,92.0,65.0,95.0,60.0,93.0,69.0,82.0
+839,Andrew,Rodriguez,male,True,6.0,0.0,Business Owner,81.0,77.0,92.0,97.0,62.0,65.0,92.0
+840,Melanie,Carter,female,False,2.0,3.0,Government Officer,99.0,69.0,71.0,84.0,96.0,84.0,69.0
+841,Randy,Lopez,male,False,2.0,26.0,Lawyer,97.0,100.0,87.0,90.0,96.0,86.0,93.0
+842,David,Cole,male,False,7.0,31.0,Construction Engineer,80.0,87.0,94.0,68.0,89.0,82.0,76.0
+843,Jennifer,Baxter,female,False,4.0,20.0,Software Engineer,88.0,62.0,91.0,83.0,97.0,83.0,63.0
+844,Shannon,Graham,female,False,1.0,9.0,Data Science,95.0,72.0,99.0,67.0,83.0,78.0,62.5
+845,Stephanie,Bush,female,False,10.0,15.0,Software Engineer,90.0,81.0,69.0,70.0,95.0,97.0,62.0
+846,Keith,Tanner,male,False,10.0,1.0,Business Owner,77.0,89.0,50.0,82.0,71.0,78.0,70.0
+847,Robert,Anderson,male,True,1.0,4.0,Business Owner,82.0,69.0,91.0,95.0,82.0,85.0,60.0
+848,Matthew,Cantu,male,False,3.0,2.0,Software Engineer,90.0,74.0,88.0,97.0,88.0,73.0,66.0
+849,Heather,Johnson,female,False,5.0,32.0,Software Engineer,94.0,90.0,81.0,92.0,100.0,82.0,98.0
+850,Lee,Taylor,male,True,7.0,2.0,Business Owner,87.0,84.0,76.0,87.0,65.0,80.0,72.0
+851,Jessica,Williams,female,False,1.0,2.0,Game Developer,86.0,66.0,88.0,98.0,68.0,79.0,77.0
+852,Holly,Sanchez,female,False,6.0,19.0,Banker,84.0,85.0,83.0,69.0,83.0,91.0,69.0
+853,James,Ray,male,False,4.0,12.0,Accountant,86.0,63.0,85.0,82.5,98.0,97.0,86.0
+854,William,Hernandez,male,False,10.0,5.0,Business Owner,70.0,78.5,98.0,96.0,64.0,83.0,91.0
+855,Lisa,Brown,female,False,4.0,22.0,Accountant,87.0,94.0,72.0,93.0,44.0,69.0,83.0
+856,Kevin,York,male,True,7.0,1.0,Business Owner,51.5,78.0,75.0,62.0,52.5,55.0,93.0
+857,Benjamin,Davis,male,False,0.0,21.0,Software Engineer,51.5,63.0,77.0,93.0,61.0,86.0,83.0
+858,Sarah,Nielsen,female,True,4.0,13.0,Business Owner,54.0,93.0,96.0,59.0,84.0,79.0,93.0
+859,Elizabeth,Parks,female,False,3.0,5.0,Real Estate Developer,59.0,100.0,64.0,68.0,86.0,89.0,91.0
+860,Deborah,Moore,female,False,2.0,8.0,Data Science,92.0,99.0,93.0,82.0,97.0,70.0,79.0
+861,Michael,Anderson,male,False,4.0,25.0,Software Engineer,100.0,62.0,78.0,74.0,72.0,73.0,78.0
+862,Brian,Adams,male,False,5.0,34.0,Scientist,92.0,81.0,84.0,84.0,84.0,66.0,74.0
+863,Anthony,Silva,male,False,3.0,0.0,Real Estate Developer,75.0,66.0,91.0,73.0,100.0,94.0,67.0
+864,Melinda,Velazquez,female,False,0.0,34.0,Software Engineer,93.0,74.0,63.0,97.0,64.0,61.0,92.0
+865,Andre,Hoffman,male,False,2.0,31.0,Lawyer,100.0,96.0,67.0,63.0,91.0,96.0,84.0
+866,Vanessa,Coleman,female,True,7.0,1.0,Business Owner,80.0,84.0,67.0,96.0,88.0,94.0,86.0
+867,Stephanie,Hernandez,female,False,5.5,28.0,Lawyer,100.0,92.0,66.0,96.0,76.0,88.0,77.0
+868,Timothy,David,male,True,4.0,5.0,Business Owner,52.0,65.0,74.0,71.0,63.0,59.0,67.0
+869,Carol,Cortez,female,False,1.0,26.0,Software Engineer,95.0,69.0,91.0,67.0,67.0,70.0,71.0
+870,Justin,Kelly,male,False,1.0,21.0,Data Science,100.0,67.0,100.0,65.0,67.0,92.0,67.0
+871,George,King,male,False,4.0,22.0,Software Engineer,96.0,73.0,90.0,84.0,64.0,75.0,62.0
+872,Ashley,Craig,female,False,3.0,30.0,Data Science,60.0,67.0,94.0,74.0,71.0,98.0,74.0
+873,Patricia,Sullivan,female,True,7.0,2.0,Business Owner,51.5,98.0,90.0,54.0,77.0,80.0,71.0
+874,David,Jones,male,False,5.0,24.0,Software Engineer,85.0,100.0,93.0,64.0,81.0,78.0,64.0
+875,Cody,Smith,male,False,10.0,15.0,Accountant,76.0,86.0,68.0,83.0,82.0,67.0,69.0
+876,Joseph,Jackson,male,False,1.0,24.0,Software Engineer,92.0,63.0,87.0,92.0,81.0,78.0,74.0
+877,Adam,Edwards,male,False,5.0,3.0,Government Officer,90.0,89.0,95.0,73.0,79.0,98.0,68.0
+878,Brian,Morales,male,True,5.0,4.0,Business Owner,73.0,53.0,68.0,60.0,95.0,96.0,99.0
+879,Melissa,Fry,female,False,5.0,42.0,Doctor,90.0,89.0,92.0,93.0,97.0,92.0,89.0
+880,Lori,Jacobson,female,False,6.0,24.0,Accountant,87.0,87.0,86.0,91.0,90.0,75.0,79.0
+881,Jessica,Shannon,female,False,1.0,0.0,Real Estate Developer,93.0,96.0,70.0,92.0,65.0,90.0,84.0
+882,Sharon,Ramirez,female,False,3.0,4.0,Real Estate Developer,75.0,91.0,68.0,86.0,81.0,72.0,89.0
+883,Nicole,Rice,female,False,3.0,25.0,Software Engineer,96.0,100.0,99.0,82.0,79.0,95.0,89.0
+884,Alison,Webster,female,True,1.0,1.0,Artist,90.5,75.0,68.0,80.33333333333333,63.0,73.0,79.0
+885,Alexander,Mitchell,male,False,5.0,35.0,Lawyer,85.0,90.0,89.0,78.66666666666667,100.0,97.0,95.0
+886,Bryan,Grimes,male,False,7.0,20.0,Software Engineer,93.0,61.0,65.0,77.0,97.0,90.0,81.0
+887,Nicole,Mcdonald,female,False,7.0,11.0,Data Science,60.0,92.0,82.0,65.0,82.0,91.0,67.0
+888,Christopher,Ramirez,male,True,3.0,21.0,Data Science,95.0,91.0,63.0,83.0,75.0,73.0,74.0
+889,Lawrence,Fields,male,True,9.0,1.0,Business Owner,61.0,73.0,76.0,51.0,76.0,50.0,77.0
+890,Rebecca,Molina,female,False,3.0,15.0,Software Engineer,97.0,81.0,65.0,70.0,62.0,70.5,75.0
+891,John,Castillo,male,False,1.0,33.0,Software Engineer,90.0,64.0,91.0,93.0,86.0,91.0,97.0
+892,Sandra,Davis,male,True,10.0,4.0,Business Owner,90.0,100.0,80.0,66.0,63.0,69.0,66.0
+893,Andrew,Smith,male,False,2.0,24.0,Software Engineer,85.0,74.0,68.0,68.0,75.0,78.0,95.0
+894,Elizabeth,Smith,female,False,1.0,13.0,Banker,82.0,87.0,98.0,73.0,74.0,89.0,66.0
+895,Scott,Schultz,male,True,6.0,12.5,Business Owner,95.0,88.0,89.0,72.0,92.0,52.0,70.0
+896,Joseph,Harper,male,False,1.0,12.0,Government Officer,95.0,96.0,80.0,68.0,90.0,91.0,99.0
+897,Ryan,Salazar,male,False,4.0,8.0,Real Estate Developer,81.0,90.0,71.0,97.0,81.0,86.0,73.0
+898,Brenda,Davis,female,False,2.0,8.0,Teacher,62.0,69.0,99.0,95.0,73.0,79.0,83.0
+899,Chad,Taylor,male,False,5.0,8.0,Real Estate Developer,95.0,92.0,89.0,64.0,77.0,80.0,66.0
+900,Natasha,Edwards,female,True,4.0,0.0,Software Engineer,64.0,62.0,88.5,85.0,74.0,91.0,93.0
+901,Pamela,Edwards,female,False,5.0,14.0,Designer,52.0,67.0,88.0,82.0,90.0,95.0,96.0
+902,Cynthia,Richardson,female,True,4.0,3.0,Business Owner,51.5,58.0,57.0,68.0,57.0,99.0,95.0
+903,Robert,Johnson,male,False,2.0,19.0,Stock Investor,87.0,80.0,84.0,65.0,91.0,84.0,65.0
+904,Kevin,Ryan,male,False,4.0,9.5,Data Science,74.0,95.0,82.0,61.0,70.0,88.0,92.0
+905,Eileen,Nicholson,female,True,7.0,0.0,Software Engineer,51.5,56.0,64.0,85.0,91.0,78.0,97.0
+906,Robert,Torres,male,False,7.0,5.0,Real Estate Developer,57.0,74.0,98.0,93.0,63.0,70.0,67.0
+907,Alicia,Beltran,female,False,6.0,4.0,Business Owner,71.33333333333333,54.0,52.0,52.0,65.0,54.0,69.0
+908,Jessica,Wong,female,False,7.0,1.0,Business Owner,85.66666666666667,83.0,71.0,98.0,93.0,95.0,99.0
+909,Ruben,Meyer,male,False,8.0,12.0,Stock Investor,100.0,84.0,73.0,96.5,97.0,85.0,63.0
+910,Megan,Alexander,female,False,3.0,27.0,Software Engineer,90.0,91.0,88.0,95.0,98.0,99.0,71.0
+911,Jennifer,Gonzalez,female,False,4.0,12.0,Banker,97.0,77.0,66.0,93.0,99.0,78.0,91.0
+912,Carl,Ferguson,male,False,3.0,21.0,Banker,77.0,93.0,71.66666666666667,75.0,88.0,81.0,89.0
+913,Valerie,Romero,female,False,9.0,23.5,Teacher,82.0,61.0,77.33333333333333,84.0,73.0,95.0,81.5
+914,Laura,Romero,female,False,3.0,26.0,Software Engineer,89.0,68.0,83.0,88.0,69.0,79.0,74.0
+915,Heidi,Adams,female,True,10.0,3.0,Business Owner,51.5,76.5,58.0,89.0,87.0,78.0,86.0
+916,Regina,Spencer,female,False,9.5,31.0,Lawyer,86.0,85.0,66.0,94.0,62.0,86.0,92.0
+917,Lee,Campbell,male,False,9.0,31.0,Scientist,92.0,74.0,95.0,97.0,87.0,78.0,68.0
+918,Noah,Mcdaniel,male,False,3.0,3.0,Data Science,71.0,70.0,60.0,84.0,87.0,87.0,64.0
+919,Dorothy,Mitchell,female,False,8.0,16.0,Software Engineer,92.0,81.0,71.0,97.0,96.0,72.0,63.0
+920,Michael,Mccarthy,male,False,5.0,29.0,Lawyer,77.0,92.0,65.0,62.0,76.0,84.0,100.0
+921,Matthew,Jones,male,False,4.0,31.0,Software Engineer,90.0,62.0,87.0,63.0,77.0,71.0,68.0
+922,John,Riley,male,False,1.0,46.0,Doctor,91.0,85.0,98.0,96.0,98.0,96.0,93.0
+923,Shelly,Dominguez,female,False,1.0,24.0,Software Engineer,94.5,72.0,96.0,97.0,71.0,85.0,61.0
+924,Ann,Evans,female,False,2.0,2.0,Real Estate Developer,98.0,73.0,85.0,78.0,61.0,74.0,96.0
+925,David,Perez,male,True,10.0,2.0,Business Owner,87.0,60.0,67.0,80.0,99.0,56.0,92.0
+926,Nicole,Bell,female,False,3.0,9.0,Teacher,66.0,64.0,82.0,82.0,72.0,96.0,100.0
+927,Amanda,Garcia,female,True,7.0,0.0,Business Owner,83.0,98.0,51.0,72.0,90.0,59.0,73.0
+928,Charles,Owens,male,False,8.0,4.0,Business Owner,51.5,94.0,90.0,68.0,61.0,77.0,92.0
+929,Teresa,Henry,female,False,6.0,4.0,Business Owner,51.5,90.0,78.0,63.0,68.0,63.0,72.0
+930,Luis,Frank,male,False,4.0,34.0,Software Engineer,100.0,97.0,74.0,74.0,82.0,75.0,69.0
+931,Timothy,Booth,male,False,4.5,34.0,Data Science,99.0,70.0,74.0,78.0,94.0,75.0,96.0
+932,Michael,Moon,male,False,5.0,32.0,Software Engineer,98.0,86.0,82.0,72.0,87.5,93.0,94.0
+933,Rachel,Hall,female,True,4.0,23.0,Software Engineer,90.0,95.0,73.0,81.0,81.0,62.0,81.0
+934,Thomas,Nguyen,male,False,2.0,20.0,Software Engineer,90.0,81.0,86.0,91.0,76.0,78.0,62.0
+935,Tiffany,Fields,female,False,1.0,5.0,Artist,68.0,67.0,65.0,68.0,79.0,97.0,63.0
+936,Jessica,Marshall,female,False,5.0,15.0,Software Engineer,91.0,60.0,98.0,77.0,82.0,74.0,63.0
+937,Maurice,Nguyen,male,False,3.0,21.0,Designer,87.0,74.0,92.0,67.0,85.0,63.0,87.0
+938,William,Kelly,male,False,1.0,30.0,Software Engineer,91.0,90.0,88.0,92.0,75.0,98.0,91.0
+939,Harry,Hunter,male,False,3.0,15.0,Accountant,98.0,72.0,87.0,74.0,100.0,84.0,85.0
+940,Gary,Gentry,male,False,6.0,18.0,Banker,85.0,74.0,79.0,82.0,71.0,87.0,67.0
+941,Maria,Malone,female,True,10.0,4.0,Business Owner,51.5,97.0,71.0,70.0,73.0,81.0,85.0
+942,Jason,Vazquez,male,False,3.0,24.0,Software Engineer,76.0,75.0,76.0,67.0,60.0,77.0,100.0
+943,Patrick,West,male,False,3.0,15.0,Banker,89.0,76.0,84.0,93.0,64.0,86.0,95.0
+944,Alexandra,Brown,female,False,3.0,2.0,Artist,76.0,73.0,74.0,73.0,81.0,87.0,84.0
+945,Jennifer,Torres,female,False,6.0,14.0,Software Engineer,91.0,61.0,100.0,88.0,73.0,84.0,100.0
+946,Daniel,Smith,male,False,1.0,5.0,Business Owner,55.0,74.5,96.0,88.0,99.0,98.0,71.0
+947,Catherine,Boyle,female,False,5.0,7.5,Real Estate Developer,93.0,88.0,76.0,73.0,67.0,88.0,76.0
+948,Amanda,Bush,female,False,1.0,10.0,Real Estate Developer,84.0,68.0,60.0,86.0,90.0,84.0,81.0
+949,Emma,Copeland,female,True,5.0,2.0,Business Owner,62.0,65.0,98.0,52.0,66.0,94.0,82.0
+950,Bradley,Avery,male,False,3.0,30.0,Lawyer,80.0,81.0,75.0,72.0,71.0,84.0,87.0
+951,Danielle,Martinez,female,False,7.0,28.0,Doctor,93.0,84.0,85.0,94.0,95.0,74.0,83.0
+952,Anna,Wolf,female,False,0.0,29.0,Lawyer,92.0,82.0,63.0,61.0,66.0,84.0,98.0
+953,Megan,Whitaker,female,False,0.0,35.0,Software Engineer,87.0,89.0,91.0,89.0,93.0,92.0,95.0
+954,Melissa,Richard,female,False,1.0,33.5,Software Engineer,83.0,69.0,93.0,60.0,94.5,83.0,88.0
+955,Richard,Small,male,True,3.0,32.0,Stock Investor,95.0,75.0,87.0,67.0,96.0,86.0,85.0
+956,Victor,Phillips,male,False,2.0,27.0,Accountant,79.0,65.0,92.0,67.0,78.0,66.0,98.0
+957,Madison,Callahan,female,False,4.0,25.0,Data Science,87.0,68.0,84.0,92.0,96.0,88.0,60.0
+958,Connor,Olson,male,False,10.0,11.0,Data Science,94.0,92.0,76.0,74.0,65.0,96.0,87.0
+959,Hunter,Allen,male,False,3.0,2.0,Game Developer,82.0,77.0,95.0,81.0,83.0,73.0,76.0
+960,Shannon,Johnson,female,False,2.0,24.0,Banker,90.0,98.0,89.0,78.0,74.0,93.0,65.0
+961,Samantha,Alexander,female,False,4.0,16.0,Accountant,94.0,68.0,62.0,76.0,72.0,94.0,89.0
+962,Justin,Lester,male,False,7.0,1.0,Artist,98.0,85.0,75.0,66.0,73.0,88.0,85.0
+963,Hunter,Miller,male,False,0.0,2.0,Game Developer,80.0,84.0,94.0,63.0,62.0,72.0,68.0
+964,Shelia,Rogers,female,False,1.0,35.0,Writer,89.0,91.0,96.0,100.0,95.0,93.0,86.0
+965,Laura,Walker,female,False,0.0,5.0,Data Science,96.0,67.0,74.0,90.0,75.0,95.0,83.0
+966,Ashley,Green,female,False,4.0,14.0,Accountant,94.0,82.0,80.0,93.0,36.0,93.0,78.0
+967,Beth,Bonilla,male,False,2.0,26.0,Data Science,64.0,65.0,97.0,96.0,80.0,80.0,78.0
+968,Ray,Padilla,male,False,3.0,41.0,Doctor,89.0,89.0,100.0,96.0,96.0,85.0,92.0
+969,Jennifer,Cummings,female,False,2.0,6.0,Software Engineer,97.0,78.0,99.0,88.0,69.0,98.0,60.0
+970,Daniel,Peterson,male,False,3.0,35.0,Software Engineer,91.0,97.0,87.0,93.0,94.0,90.0,88.0
+971,Andrew,Miller,male,False,2.5,30.0,Construction Engineer,96.0,98.0,99.0,65.0,95.0,76.0,68.0
+972,Scott,Jacobson,male,False,2.0,12.0,Banker,81.0,68.0,97.0,86.0,90.0,78.0,80.0
+973,Jennifer,Baker,female,False,2.0,29.0,Software Engineer,87.0,89.0,61.0,66.0,72.0,90.0,61.0
+974,Suzanne,Morrow,female,False,9.0,4.0,Business Owner,67.0,56.0,77.0,93.0,95.0,50.0,64.0
+975,Melissa,Gonzales,female,False,2.0,0.0,Artist,100.0,95.0,60.0,76.5,77.0,89.0,67.0
+976,Erik,Miller,male,False,3.0,17.0,Software Engineer,88.0,74.0,60.0,60.0,78.0,94.0,69.0
+977,Pamela,Flores,female,False,1.0,20.0,Software Engineer,86.0,64.0,100.0,76.0,99.0,77.0,84.5
+978,Amanda,Hernandez,female,False,2.0,35.0,Scientist,85.0,87.0,90.0,82.0,87.0,97.0,100.0
+979,Gregory,Schaefer,male,False,2.0,26.0,Software Engineer,93.0,95.0,80.0,88.0,83.0,62.0,65.0
+980,Annette,Logan,female,False,3.0,24.0,Data Science,80.0,66.0,77.0,81.0,99.0,99.0,83.0
+981,Tamara,Long,female,True,6.0,0.0,Business Owner,56.0,67.0,57.0,79.0,87.0,89.0,89.0
+982,John,Baker,male,False,7.0,32.0,Construction Engineer,87.0,62.0,84.0,96.0,69.0,98.0,64.0
+983,Justin,Lynch,male,False,4.0,4.0,Real Estate Developer,97.0,85.0,96.0,61.0,97.0,79.0,70.0
+984,Daniel,Knight,male,False,3.0,34.0,Scientist,86.0,67.0,98.0,86.0,86.0,83.0,89.0
+985,Angelica,Jones,female,True,3.0,29.0,Software Engineer,97.0,85.0,81.0,71.0,62.0,62.0,82.0
+986,Lance,Nelson,male,False,2.0,35.0,Data Science,91.0,74.5,97.0,97.0,100.0,79.0,99.0
+987,Katherine,Jacobson,female,False,5.0,23.0,Software Engineer,86.0,64.0,96.0,78.0,86.0,96.0,92.0
+988,Corey,Taylor,male,True,8.0,5.0,Business Owner,90.0,97.0,54.0,59.0,82.0,76.0,72.0
+989,Laura,Russell,female,False,0.0,1.0,Game Developer,95.0,87.0,87.0,84.0,95.0,84.0,65.0
+990,Arthur,Harris,male,False,1.0,7.5,Banker,90.0,100.0,76.0,76.0,84.0,79.0,84.0
+991,Victoria,Garcia,female,False,1.0,14.0,Data Science,66.0,68.0,87.0,70.0,77.0,75.0,89.0
+992,David,Gonzales,male,False,6.0,16.0,Business Owner,81.0,92.0,72.0,91.0,67.0,71.0,88.0
+993,Charles,Thomas,male,True,2.0,18.0,Software Engineer,85.0,99.0,86.0,69.0,68.0,98.0,62.0
+994,Oscar,Gonzalez,male,False,1.0,47.0,Doctor,94.0,90.0,95.0,85.0,98.0,91.0,96.0
+995,Sarah,Miller,female,False,2.0,4.0,Game Developer,81.0,71.0,83.0,63.0,80.0,79.0,83.0
+996,Eric,Davis,male,True,1.0,32.0,Software Engineer,97.0,87.0,95.0,67.0,98.0,93.0,89.0
+997,Patrick,Martin,male,False,3.0,20.0,Accountant,100.0,79.0,72.0,98.0,87.0,76.0,76.0
+998,Susan,Schmidt,female,True,6.0,3.0,Business Owner,54.0,64.0,72.0,80.0,98.0,83.0,85.0
+999,Brett,Bell,male,True,5.0,19.0,Software Engineer,97.0,87.0,70.0,74.0,73.0,74.0,81.0
+1000,Dennis,Summers,male,False,1.0,5.0,Real Estate Developer,65.0,83.0,67.0,84.0,89.0,65.0,73.0
